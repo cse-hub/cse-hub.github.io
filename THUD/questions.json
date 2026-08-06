@@ -1,0 +1,4997 @@
+[
+ {
+  "id": 1,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Pivot",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong quan hệ 'one to many' của Power Pivot, bảng cho phép giá trị khóa ngoại (foreign key) bị trùng lặp được gọi là gì?",
+  "options": [
+   "Bảng quan hệ (Relationship Table)",
+   "Bảng tra cứu (Lookup Table)",
+   "Bảng danh mục (Master Table)",
+   "Bảng giao dịch (Transaction Table)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 2,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Giả thuyết H0 trong kiểm định Chi-square về mối liên hệ giữa 2 biến định tính là gì?",
+  "options": [
+   "Phương sai của hai biến bằng nhau",
+   "Hai biến có mối liên hệ tuyến tính hoàn hảo",
+   "Trung bình của hai biến bằng nhau",
+   "Không tồn tại mối liên hệ giữa 2 biến"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 3,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Query",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Ba giai đoạn chính trong quy trình ETL mà Power Query thực hiện là gì?",
+  "options": [
+   "Input - Process - Output",
+   "Design - Build - Test",
+   "Extract (trích xuất) - Transform (chuyển đổi) - Load (tải)",
+   "Collect - Clean - Store vĩnh viễn không thể chỉnh sửa"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 4,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 81 người trả lời, phân bố theo nhóm 'Tiền mặt': 37 người, 'Chuyển khoản': 5 người, 'Thẻ tín dụng': 15 người, 'Ví điện tử': 24 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'Chuyển khoản' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "18.5%",
+   "45.7%",
+   "29.6%",
+   "6.2%"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 5,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Đồ thị SPSS",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để vẽ biểu đồ thanh trong SPSS, quy trình thực hiện là gì?",
+  "options": [
+   "Analyze → Descriptive Statistics → Frequencies",
+   "Graph → Legacy Dialogs → Bar",
+   "Data → Select Cases",
+   "Transform → Recode Into Different Variables"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 6,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Biến đổi dữ liệu",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Lệnh Select Cases trong SPSS (Data → Select Cases) có chức năng gì?",
+  "options": [
+   "Lọc ra một tập con các quan sát thỏa mãn điều kiện cho trước để phân tích",
+   "Tạo mối quan hệ giữa các bảng dữ liệu",
+   "Tính hệ số hồi quy chuẩn hóa (Beta)",
+   "Mã hóa lại toàn bộ giá trị của một biến"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 7,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Cửa sổ Data Editor trong SPSS gồm hai chế độ xem chính nào?",
+  "options": [
+   "Data View và Chart View",
+   "Variable View và Output View",
+   "Syntax View và Script View",
+   "Data View và Variable View"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 8,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 101 người trả lời, phân bố theo nhóm 'Facebook': 6 người, 'Instagram': 29 người, 'TikTok': 28 người, 'Khác': 38 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'Instagram' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "5.9%",
+   "28.7%",
+   "37.6%",
+   "27.7%"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 9,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Có mấy phương pháp phổ biến để xác định điểm hòa vốn theo nội dung bài giảng?",
+  "options": [
+   "Chỉ một phương pháp duy nhất là Goal Seek",
+   "Hai phương pháp: phương pháp đại số và sử dụng công cụ Goal Seek",
+   "Ba phương pháp: đại số, Goal Seek và Solver",
+   "Bốn phương pháp bao gồm cả hồi quy tuyến tính"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 10,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chỉ tiêu 'Số lượng khách hàng mỗi ngày' nên được mã hóa theo loại thang đo nào khi nhập liệu vào SPSS/Excel?",
+  "options": [
+   "Thang đo thứ bậc",
+   "Thang đo khoảng",
+   "Thang đo tỷ lệ",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 11,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trình đơn thả xuống (Combobox) trong Dashboard dùng để làm gì?",
+  "options": [
+   "Kiểm định giả thuyết thống kê",
+   "Tính tổng các giá trị trong bảng dữ liệu",
+   "Tạo mối quan hệ giữa các bảng dữ liệu",
+   "Cho phép người dùng chọn thực hiện một trong nhiều lựa chọn có sẵn"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 12,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Chi phí - Doanh thu",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Nếu giá bán sản phẩm tăng lên trong khi chi phí cố định và biến đổi không đổi, sản lượng hòa vốn sẽ thay đổi như thế nào?",
+  "options": [
+   "Sản lượng hòa vốn giảm xuống",
+   "Không thể xác định nếu chưa biết chi phí biến đổi",
+   "Sản lượng hòa vốn tăng lên",
+   "Sản lượng hòa vốn không đổi"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 13,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Pivot",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Power Pivot cho phép đưa dữ liệu vào Data Model với quy mô dữ liệu như thế nào?",
+  "options": [
+   "Chỉ xử lý tối đa 10.000 dòng dữ liệu",
+   "Chỉ xử lý được dữ liệu dạng văn bản",
+   "Chỉ xử lý được một bảng duy nhất, không tạo được quan hệ",
+   "Có thể xử lý hơn 1.000.000 dòng dữ liệu"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 14,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chỉ tiêu 'Chỉ số IQ đo được' nên được mã hóa theo loại thang đo nào khi nhập liệu vào SPSS/Excel?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo danh nghĩa",
+   "Thang đo thứ bậc",
+   "Thang đo khoảng"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 15,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tập tin SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Tập tin kết quả (output) của SPSS có phần mở rộng nào?",
+  "options": [
+   "*.sps",
+   "*.spv",
+   "*.sav",
+   "*.sbs"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 16,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Khi so sánh hai dự án loại trừ nhau (chỉ chọn 1), tiêu chí NPV thường được ưu tiên hơn IRR trong trường hợp nào?",
+  "options": [
+   "Khi hai dự án có quy mô vốn đầu tư khác nhau đáng kể",
+   "Khi thời gian thực hiện dự án bằng 0",
+   "Khi cả hai dự án đều không có dòng tiền trong tương lai",
+   "Khi suất chiết khấu không thể xác định được"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 17,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thủ tục Descriptives trong SPSS phù hợp áp dụng cho loại biến nào?",
+  "options": [
+   "Chỉ biến thứ bậc",
+   "Chỉ biến nhị phân (0/1)",
+   "Biến định tính (danh nghĩa)",
+   "Biến định lượng"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 18,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.015 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 19,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [10, 20, 29, 39, 48, 51, 53]. Giá trị lớn nhất (Max) là bao nhiêu?",
+  "options": [
+   "39",
+   "53",
+   "35.71",
+   "10"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 20,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Nếu Sig. của kiểm định tương quan Pearson nhỏ hơn mức ý nghĩa α, điều đó cho biết gì?",
+  "options": [
+   "Hệ số tương quan r tính được có ý nghĩa thống kê (có cơ sở bác bỏ H0: không có mối liên hệ)",
+   "Hệ số tương quan r chắc chắn bằng 1",
+   "Dữ liệu không đủ điều kiện để phân tích tương quan",
+   "Hai biến hoàn toàn độc lập với nhau"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 21,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Goal Seek",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong hộp thoại Goal Seek, mục 'Set cell' dùng để khai báo điều gì?",
+  "options": [
+   "Ô biến độc lập (x) sẽ được thay đổi",
+   "Ô chứa tên của kịch bản đang xét",
+   "Ô chứa công thức (kết quả f(x)) cần đạt giá trị mục tiêu",
+   "Ô chứa giá trị mục tiêu mong muốn"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 22,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Bước đầu tiên khi xây dựng một bảng điều khiển (Dashboard) là gì?",
+  "options": [
+   "Đặt mật khẩu bảo vệ trang tính",
+   "Xác định mục đích sử dụng của bảng điều khiển",
+   "Tạo Pivot Table trước khi thu thập dữ liệu",
+   "Vẽ biểu đồ trực quan ngay lập tức"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 23,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 216.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 75.000.000 đ, 47.000.000 đ, 119.000.000 đ. Với suất chiết khấu r = 6%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-3.500.756 đ",
+   "3.500.756 đ",
+   "-4.901.058 đ",
+   "212.499.244 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 24,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Quy trình thực hiện tương quan Spearman trong SPSS tương tự thủ tục nào nhưng chọn hệ số khác?",
+  "options": [
+   "Transform → Recode Into Different Variables",
+   "Analyze → Correlate → Bivariate (chọn Spearman thay vì Pearson)",
+   "Analyze → Regression → Linear",
+   "Analyze → Descriptive Statistics → Explore"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 25,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Đồ thị SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Biểu đồ nào trong SPSS dùng cho biến định lượng liên tục để biểu diễn phân phối của tập dữ liệu?",
+  "options": [
+   "Biểu đồ tròn (Pie)",
+   "Nhật đồ - tần số (Histogram)",
+   "Biểu đồ phân tán (Scatter)",
+   "Biểu đồ thanh (Bar)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 26,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao không thể tính 'giá trị trung bình' một cách có ý nghĩa cho biến 'Mã ngành học' dù đây là các con số?",
+  "options": [
+   "Vì Mã ngành học chỉ là thang đo danh nghĩa dùng để phân loại, các con số không mang ý nghĩa định lượng",
+   "Vì thang đo danh nghĩa không thể biểu diễn bằng con số",
+   "Vì Mã ngành học luôn có giá trị bằng nhau giữa các sinh viên",
+   "Vì Excel không hỗ trợ hàm AVERAGE cho dữ liệu dạng số"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 27,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: KH01→Hà Nội, KH02→Đà Nẵng, KH03→TP.HCM, KH04→Cần Thơ, KH05→Hải Phòng. Dùng công thức =VLOOKUP(\"KH02\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "Hà Nội",
+   "Cần Thơ",
+   "Đà Nẵng",
+   "TP.HCM"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 28,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Đường Q-Q Plot trong kiểm tra giả định hồi quy dùng để kiểm tra điều gì?",
+  "options": [
+   "Phân phối chuẩn của phần dư (residuals)",
+   "Mức độ phù hợp tổng thể (R²) của mô hình",
+   "Tính độc lập của sai số theo thời gian",
+   "Hiện tượng đa cộng tuyến giữa các biến độc lập"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 29,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 7.000.000 đ, giá bán P = 271.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 113.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "55 sản phẩm",
+   "44 sản phẩm",
+   "62 sản phẩm",
+   "26 sản phẩm"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 30,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 45.000.000 đ, giá bán P = 99.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 62.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "1.520 sản phẩm",
+   "455 sản phẩm",
+   "726 sản phẩm",
+   "1.216 sản phẩm"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 31,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [19, 23, 29, 40, 59, 87, 96, 99]. Giá trị trung vị (Median) là bao nhiêu?",
+  "options": [
+   "99",
+   "49.5",
+   "56.5",
+   "19"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 32,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Data Table",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Công cụ Data Table trong Excel (What-If Analysis) dùng để làm gì?",
+  "options": [
+   "Xem kết quả của một công thức thay đổi như thế nào theo một hoặc hai biến đầu vào",
+   "Tính tổng có điều kiện trên nhiều vùng",
+   "Tạo bảng dữ liệu chính thức (Insert Table) cho vùng dữ liệu",
+   "Tạo mối quan hệ giữa các bảng trong Power Pivot"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 33,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thang đo nào cho phép sắp xếp thứ bậc nhưng không xác định được khoảng cách giữa các giá trị?",
+  "options": [
+   "Thang đo khoảng",
+   "Thang đo thứ bậc",
+   "Thang đo danh nghĩa",
+   "Thang đo tỷ lệ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 34,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Hàm AVERAGEIFS khác gì so với hàm AVERAGE thông thường?",
+  "options": [
+   "AVERAGEIFS chỉ tính trung bình của toàn bộ vùng dữ liệu không điều kiện",
+   "AVERAGEIFS tính trung bình có điều kiện trên một hoặc nhiều vùng dữ liệu",
+   "AVERAGEIFS chỉ áp dụng được cho dữ liệu định tính",
+   "AVERAGEIFS dùng để đếm số lượng giá trị thỏa điều kiện"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 35,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Phép toán thống kê nào KHÔNG thể thực hiện với dữ liệu đo bằng thang đo danh nghĩa?",
+  "options": [
+   "Tính giá trị trung bình (mean)",
+   "Tính tần suất",
+   "Đếm tần số",
+   "Xác định giá trị mode"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 36,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 218.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 121.000.000 đ, 147.000.000 đ. Với suất chiết khấu r = 10%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "13.487.603 đ",
+   "-13.487.603 đ",
+   "231.487.603 đ",
+   "18.882.645 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 37,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Cặp hàm nào thường được kết hợp để tìm kiếm linh hoạt hơn VLOOKUP/HLOOKUP, không phụ thuộc thứ tự cột?",
+  "options": [
+   "MATCH và INDEX",
+   "SUMIFS và COUNTIFS",
+   "AVERAGE và MEDIAN",
+   "RANK và MODE"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 38,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Data View trong SPSS thể hiện điều gì?",
+  "options": [
+   "Thông tin định nghĩa biến như nhãn biến, loại dữ liệu",
+   "Cú pháp lệnh SPSS",
+   "Kết quả phân tích thống kê",
+   "Giá trị dữ liệu thực hoặc nhãn trị số đã được xác định"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 39,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: KH01→Hà Nội, KH02→Đà Nẵng, KH03→TP.HCM, KH04→Cần Thơ, KH05→Hải Phòng. Dùng công thức =VLOOKUP(\"KH04\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "Hà Nội",
+   "Cần Thơ",
+   "TP.HCM",
+   "Đà Nẵng"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 40,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: HD001→1200000, HD002→3400000, HD003→2750000, HD004→980000, HD005→4500000. Dùng công thức =VLOOKUP(\"HD003\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "2750000",
+   "1200000",
+   "3400000",
+   "980000"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 41,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 26.000.000 đ, giá bán P = 75.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 55.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "1.300 sản phẩm",
+   "347 sản phẩm",
+   "1.625 sản phẩm",
+   "473 sản phẩm"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 42,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tập tin SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Tập tin cú pháp lệnh (syntax) của SPSS có phần mở rộng nào?",
+  "options": [
+   "*.spv",
+   "*.sav",
+   "*.sps",
+   "*.wwd"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 43,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.041 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 44,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "What-If Analysis",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Nhóm công cụ 'What-If Analysis' trong Excel nằm ở thẻ (tab) nào?",
+  "options": [
+   "Insert",
+   "Data",
+   "Formulas",
+   "Review"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 45,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Biến 'Tuổi' của một người thuộc loại thang đo nào?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo thứ bậc",
+   "Thang đo danh nghĩa",
+   "Thang đo khoảng"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 46,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hàm nào cho phép đếm số ô thỏa nhiều điều kiện đồng thời trên nhiều vùng khác nhau?",
+  "options": [
+   "SUMPRODUCT",
+   "FREQUENCY",
+   "COUNTIF",
+   "COUNTIFS"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 47,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = 0.76. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan thuận (cùng chiều) và rất chặt chẽ",
+   "tương quan thuận (cùng chiều) nhưng khá yếu",
+   "tương quan thuận (cùng chiều) và khá chặt chẽ",
+   "tương quan nghịch (ngược chiều) nhưng khá yếu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 48,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Biến 'Cân nặng (kg)' được đo lường bằng loại thang đo nào?",
+  "options": [
+   "Thang đo khoảng",
+   "Thang đo thứ bậc",
+   "Thang đo tỷ lệ",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 49,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Một dự án được xem là đáng đầu tư về mặt NPV khi:",
+  "options": [
+   "NPV bằng chi phí đầu tư ban đầu",
+   "NPV bằng 0 tại mọi mức lãi suất",
+   "NPV nhỏ hơn 0",
+   "NPV lớn hơn 0"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 50,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.547 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 51,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "IRR là viết tắt của cụm từ nào?",
+  "options": [
+   "Internal Revenue Rate",
+   "Investment Return Ratio",
+   "Initial Rate of Return",
+   "Internal Rate of Return (Tỷ suất sinh lời nội bộ)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 52,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Solver",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Solver là add-in có sẵn trong chương trình nào?",
+  "options": [
+   "SPSS",
+   "Microsoft Excel",
+   "Power BI Desktop",
+   "Microsoft Word"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 53,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 6.000.000 đ, giá bán P = 180.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 107.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "103 sản phẩm",
+   "33 sản phẩm",
+   "56 sản phẩm",
+   "82 sản phẩm"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 54,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 58.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 128.000.000 đ, 57.000.000 đ. Với suất chiết khấu r = 12%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "142.416.071 đ",
+   "101.725.765 đ",
+   "-101.725.765 đ",
+   "159.725.765 đ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 55,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chỉ tiêu 'Quốc tịch' nên được mã hóa theo loại thang đo nào khi nhập liệu vào SPSS/Excel?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo danh nghĩa",
+   "Thang đo khoảng",
+   "Thang đo thứ bậc"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 56,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Solver",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Thành phần 'Constraints' trong hộp thoại Solver dùng để khai báo điều gì?",
+  "options": [
+   "Các ô biến quyết định sẽ được thay đổi",
+   "Phương pháp giải (Simplex, GRG Nonlinear...)",
+   "Các điều kiện ràng buộc mà lời giải phải thỏa mãn",
+   "Ô chứa kết quả hàm mục tiêu cần tối ưu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 57,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trước khi xây dựng Dashboard, câu hỏi 'Ai sẽ sử dụng bảng điều khiển?' thuộc bước nào trong quy trình 5 bước?",
+  "options": [
+   "Bước 2: Chuẩn bị dữ liệu",
+   "Bước 3: Phác thảo cấu trúc",
+   "Bước 1: Xác định mục đích",
+   "Bước 5: Tạo bảng điều khiển"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 58,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Bước 'Chuẩn bị dữ liệu' khi xây dựng Dashboard bao gồm những công việc nào?",
+  "options": [
+   "Thu thập dữ liệu, làm sạch dữ liệu và chuyển đổi bảng dữ liệu",
+   "Chỉ vẽ biểu đồ trực quan",
+   "Chỉ thiết kế giao diện người dùng cuối cùng",
+   "Chỉ tính toán các chỉ số thống kê cần thiết"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 59,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả phân tích tương quan Pearson giữa hai biến cho hệ số r = 0.85. Nhận định nào đúng nhất về mối quan hệ này?",
+  "options": [
+   "tương quan thuận (cùng chiều) và rất chặt chẽ",
+   "tương quan nghịch (ngược chiều) và tương đối chặt chẽ",
+   "tương quan thuận (cùng chiều) nhưng khá yếu",
+   "tương quan nghịch (ngược chiều) nhưng khá yếu"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 60,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.3. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan thuận (cùng chiều) ở mức trung bình",
+   "tương quan nghịch (ngược chiều) nhưng khá yếu",
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ",
+   "tương quan nghịch (ngược chiều) và tương đối chặt chẽ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 61,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Biến đổi dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Chức năng Compute Variable trong SPSS (Transform → Compute Variable) dùng để làm gì?",
+  "options": [
+   "Vẽ biểu đồ phân tán cho hai biến",
+   "Kiểm định giả thuyết về trung bình tổng thể",
+   "Tạo biến mới bằng cách tính toán từ các biến đã có sẵn trong tập dữ liệu",
+   "Lọc bỏ các quan sát không hợp lệ khỏi tập dữ liệu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 62,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 121.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 121.000.000 đ, 28.000.000 đ, 150.000.000 đ. Với suất chiết khấu r = 8%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "134.117.360 đ",
+   "-134.117.360 đ",
+   "187.764.304 đ",
+   "255.117.360 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 63,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Khi sử dụng Goal Seek để tìm sản lượng hòa vốn, ô 'Set cell' thường là ô nào?",
+  "options": [
+   "Ô tính lợi nhuận (đặt giá trị mục tiêu = 0)",
+   "Ô chứa chi phí cố định",
+   "Ô chứa sản lượng cần tìm",
+   "Ô chứa giá bán sản phẩm"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 64,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để thể hiện tỷ trọng đóng góp doanh thu của từng dòng sản phẩm trong tổng doanh thu, nên sử dụng loại biểu đồ nào là phù hợp nhất?",
+  "options": [
+   "Biểu đồ Waterfall",
+   "Biểu đồ tròn (Pie chart)",
+   "Biểu đồ phân tán (Scatter)",
+   "Biểu đồ cột (Bar/Column chart)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 65,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Đồ thị SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Biểu đồ nào trong SPSS phù hợp với dữ liệu định danh hoặc thứ bậc, thể hiện tần số/tần suất bằng chiều cao các thanh?",
+  "options": [
+   "Nhật đồ tần số (Histogram)",
+   "Biểu đồ phân tán (Scatter)",
+   "Biểu đồ thanh (Bar chart)",
+   "Biểu đồ đường (Line)"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 66,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "NPV và IRR được sử dụng phổ biến để làm gì?",
+  "options": [
+   "Tìm điểm hòa vốn của một sản phẩm",
+   "Kiểm định giả thuyết thống kê về trung bình tổng thể",
+   "Xây dựng bảng điều khiển (Dashboard) trực quan",
+   "Đánh giá và so sánh hiệu quả đầu tư của các dự án có dòng tiền vào/ra thay đổi theo thời gian"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 67,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thang đo nào xác định được khoảng cách giữa các giá trị nhưng phép chia không có ý nghĩa?",
+  "options": [
+   "Thang đo khoảng",
+   "Thang đo danh nghĩa",
+   "Thang đo thứ bậc",
+   "Thang đo tỷ lệ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 68,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hàm nào trong Excel dùng để đếm số ô thỏa mãn một điều kiện cho trước?",
+  "options": [
+   "SUMIF",
+   "VLOOKUP",
+   "AVERAGEIF",
+   "COUNTIF"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 69,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm luận lý",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Hàm IFERROR trong Excel dùng để làm gì?",
+  "options": [
+   "Trả về một giá trị thay thế khi công thức gốc phát sinh lỗi",
+   "So sánh hai điều kiện luận lý AND/OR",
+   "Đếm số ô có lỗi trong một vùng dữ liệu",
+   "Tính tổng các ô không có lỗi"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 70,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Dữ liệu khảo sát dạng 'Doanh số bán hàng theo quý (triệu đồng)' phù hợp nhất với loại thang đo nào?",
+  "options": [
+   "Thang đo thứ bậc",
+   "Thang đo tỷ lệ",
+   "Thang đo khoảng",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 71,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [9, 24, 53, 55, 82]. Giá trị nhỏ nhất (Min) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "82",
+   "9",
+   "44.6",
+   "53"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 72,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Chi phí - Doanh thu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Chi phí cố định (Fixed Cost) là loại chi phí có đặc điểm gì?",
+  "options": [
+   "Không thay đổi theo sản lượng sản xuất/bán ra",
+   "Thay đổi tỷ lệ thuận với sản lượng sản xuất/bán ra",
+   "Chỉ phát sinh khi doanh nghiệp đạt điểm hòa vốn",
+   "Luôn bằng 0 khi sản lượng bằng 0"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 73,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trong bảng ANOVA của kết quả hồi quy SPSS, chỉ số F được dùng để làm gì?",
+  "options": [
+   "Tính giá trị trung bình của biến phụ thuộc",
+   "Xác định thang đo phù hợp cho biến độc lập",
+   "Kiểm định sự phù hợp (có ý nghĩa thống kê) của mô hình hồi quy với tổng thể",
+   "Đo mức độ tương quan giữa hai biến định lượng"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 74,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Solver",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trong bài toán Solver, thành phần nào xác định hướng tối ưu (Max/Min/Value of) cần đạt được?",
+  "options": [
+   "Set Cell Reference",
+   "Constraints (ràng buộc)",
+   "Objective (hàm mục tiêu)",
+   "Variable cells (ô biến quyết định)"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 75,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "What-If Analysis",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Điểm khác biệt cơ bản giữa Goal Seek và Scenario Manager là gì?",
+  "options": [
+   "Goal Seek tìm 1 giá trị đầu vào để đạt 1 mục tiêu cụ thể, còn Scenario Manager so sánh nhiều bộ giá trị đầu vào (kịch bản) khác nhau cùng lúc",
+   "Goal Seek so sánh nhiều kịch bản còn Scenario Manager chỉ tìm một giá trị duy nhất",
+   "Goal Seek chỉ dùng cho dữ liệu định tính còn Scenario Manager dùng cho dữ liệu định lượng",
+   "Cả hai công cụ đều cho kết quả giống hệt nhau trong mọi trường hợp"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 76,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.564 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 77,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hàm FREQUENCY trong Excel là loại công thức gì và cần thao tác đặc biệt nào khi nhập?",
+  "options": [
+   "Hàm điều kiện, cần nhấn Tab",
+   "Công thức thường, chỉ cần nhấn Enter",
+   "Hàm tra cứu, cần nhấn Shift+Enter",
+   "Công thức mảng, cần nhấn Ctrl+Shift+Enter"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 78,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Biến đổi dữ liệu",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Khi nào nên sử dụng Visual Binning thay vì Recode thủ công?",
+  "options": [
+   "Khi cần chia một biến định lượng liên tục thành nhiều khoảng (bin) một cách trực quan, nhanh chóng, đặc biệt với biến có nhiều giá trị",
+   "Khi muốn tính hệ số tương quan giữa hai biến định lượng",
+   "Khi cần kiểm định giả thuyết về phân phối chuẩn",
+   "Khi biến cần mã hóa là biến định tính có ít hơn 3 biểu hiện"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 79,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho bảng dò tìm gồm các cặp giá trị: SP1→150000, SP2→200000, SP3→175000, SP4→220000. Sử dụng công thức =VLOOKUP(\"SP3\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "175000",
+   "200000",
+   "220000",
+   "150000"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 80,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Kiểm định Chi-square (χ²) được dùng để kiểm định điều gì?",
+  "options": [
+   "Mối liên hệ giữa hai biến định tính (danh nghĩa - danh nghĩa hoặc danh nghĩa - thứ bậc)",
+   "Độ tin cậy của thang đo Likert",
+   "Mối liên hệ tuyến tính giữa hai biến định lượng",
+   "Sự khác biệt trung bình giữa hai nhóm độc lập"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 81,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [29, 37, 53, 66, 69, 81, 89]. Giá trị nhỏ nhất (Min) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "89",
+   "60.57",
+   "29",
+   "66"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 82,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [26, 29, 53, 62, 68, 74, 94, 95]. Giá trị trung bình (Mean) là bao nhiêu?",
+  "options": [
+   "26",
+   "95",
+   "62.62",
+   "65.0"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 83,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.71. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) và tương đối chặt chẽ",
+   "tương quan nghịch (ngược chiều) ở mức trung bình",
+   "tương quan thuận (cùng chiều) ở mức trung bình",
+   "tương quan nghịch (ngược chiều) nhưng khá yếu"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 84,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Data Table",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Data Table một biến (One-variable Data Table) trong Excel cho phép quan sát điều gì?",
+  "options": [
+   "Kết quả tối ưu hóa của bài toán có nhiều ràng buộc",
+   "Mối tương quan tuyến tính giữa hai biến định lượng",
+   "Kết quả của một hoặc nhiều công thức thay đổi như thế nào khi MỘT biến đầu vào thay đổi giá trị",
+   "Sự khác biệt trung bình giữa hai nhóm dữ liệu độc lập"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 85,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Pivot",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Sau khi thêm bảng vào Data Model, thao tác nào cho phép xem và tạo mối quan hệ (relationship) giữa các bảng một cách trực quan?",
+  "options": [
+   "Custom Tables",
+   "Chart Wizard",
+   "Data View",
+   "Diagram View (trong thẻ Home của Power Pivot)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 86,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu: [5, 8, 8, 10, 14, 20]. Sử dụng hàm Excel phù hợp, giá trị trung bình (Mean) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "5",
+   "10.83",
+   "20",
+   "9.0"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 87,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Chi phí - Doanh thu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Lợi nhuận trong bài toán điểm hòa vốn được tính theo công thức tổng quát nào?",
+  "options": [
+   "Lợi nhuận = Chi phí cố định - Chi phí biến đổi",
+   "Lợi nhuận = NPV - IRR",
+   "Lợi nhuận = Giá bán × Chi phí biến đổi",
+   "Lợi nhuận = Tổng doanh thu - Tổng chi phí (cố định + biến đổi)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 88,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "NPV là viết tắt của cụm từ nào?",
+  "options": [
+   "National Present Value",
+   "Net Present Value (Giá trị hiện tại thuần)",
+   "Net Payback Value",
+   "Net Profit Value"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 89,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [6, 31, 32, 41, 54, 63, 66, 77]. Giá trị lớn nhất (Max) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "77",
+   "46.25",
+   "47.5",
+   "6"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 90,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 111.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 47.000.000 đ, 94.000.000 đ. Với suất chiết khấu r = 10%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "120.413.223 đ",
+   "9.413.223 đ",
+   "-9.413.223 đ",
+   "13.178.512 đ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 91,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong thủ tục Explore, biến đưa vào khung 'Dependent List' phải là loại biến nào?",
+  "options": [
+   "Biến thời gian dùng để sắp xếp dữ liệu",
+   "Biến định lượng cần thống kê mô tả",
+   "Biến định tính dùng để phân nhóm",
+   "Biến trọng số (weight variable)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 92,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Công cụ Histogram trong Data Analysis của Excel dùng để làm gì?",
+  "options": [
+   "Tính hệ số tương quan giữa hai biến",
+   "Thống kê tần số xuất hiện của dữ liệu theo các khoảng giá trị (bin)",
+   "Tính giá trị NPV của một dự án đầu tư",
+   "Tìm điểm hòa vốn của doanh nghiệp"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 93,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Điểm hòa vốn (break-even point) là điểm mà tại đó:",
+  "options": [
+   "Chi phí cố định bằng chi phí biến đổi",
+   "Doanh thu đạt giá trị lớn nhất có thể",
+   "Tổng doanh thu bằng tổng chi phí (lợi nhuận bằng 0)",
+   "Lợi nhuận đạt giá trị lớn nhất"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 94,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Biểu đồ điểm hòa vốn (break-even chart) thể hiện điểm hòa vốn là giao điểm của hai đường nào?",
+  "options": [
+   "Đường hồi quy tuyến tính và đường trung bình",
+   "Đường NPV và đường IRR",
+   "Đường chi phí cố định và đường chi phí biến đổi",
+   "Đường tổng doanh thu và đường tổng chi phí"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 95,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 38.000.000 đ, giá bán P = 273.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 139.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "139 sản phẩm",
+   "354 sản phẩm",
+   "284 sản phẩm",
+   "273 sản phẩm"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 96,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hồi quy tuyến tính bội (đa biến) mô hình hóa mối quan hệ giữa:",
+  "options": [
+   "Nhiều biến phụ thuộc và nhiều biến độc lập",
+   "Chỉ các biến định tính với nhau",
+   "Một biến phụ thuộc (Y) và nhiều biến độc lập (Xi)",
+   "Hai biến định lượng có tính đối xứng như tương quan"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 97,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả hồi quy cho R-Squared = 0.138. Phát biểu nào diễn giải đúng ý nghĩa của hệ số này?",
+  "options": [
+   "Xác suất mô hình có ý nghĩa thống kê là 13.8%",
+   "Khoảng 13.8% sự biến thiên của biến phụ thuộc được giải thích bởi (các) biến độc lập trong mô hình",
+   "Mô hình dự đoán chính xác 13.8% số quan sát trong mẫu",
+   "Hệ số tương quan giữa phần dư và biến phụ thuộc là 13.8%"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 98,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = -2.54 + 0.19×X. Với X = 1, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "-2.73",
+   "-2.35",
+   "-1.97",
+   "-0.22"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 99,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả hồi quy cho R-Squared = 0.151. Phát biểu nào diễn giải đúng ý nghĩa của hệ số này?",
+  "options": [
+   "Mô hình dự đoán chính xác 15.1% số quan sát trong mẫu",
+   "Hệ số tương quan giữa phần dư và biến phụ thuộc là 15.1%",
+   "Xác suất mô hình có ý nghĩa thống kê là 15.1%",
+   "Khoảng 15.1% sự biến thiên của biến phụ thuộc được giải thích bởi (các) biến độc lập trong mô hình"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 100,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 365.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 42.000.000 đ, 48.000.000 đ, 21.000.000 đ. Với suất chiết khấu r = 6%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-265.025.524 đ",
+   "265.025.524 đ",
+   "-371.035.734 đ",
+   "99.974.476 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 101,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để khám phá mối quan hệ giữa hai biến định lượng liên tục, nên sử dụng loại biểu đồ nào là phù hợp nhất?",
+  "options": [
+   "Biểu đồ Histogram",
+   "Biểu đồ cột (Bar/Column chart)",
+   "Biểu đồ Waterfall",
+   "Biểu đồ phân tán (Scatter)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 102,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 60.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 52.000.000 đ, 74.000.000 đ. Với suất chiết khấu r = 12%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "45.420.918 đ",
+   "105.420.918 đ",
+   "63.589.286 đ",
+   "-45.420.918 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 103,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 81 người trả lời, phân bố theo nhóm 'Miền Bắc': 10 người, 'Miền Trung': 32 người, 'Miền Nam': 4 người, 'Nước ngoài': 35 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'Miền Nam' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "43.2%",
+   "12.3%",
+   "4.9%",
+   "39.5%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 104,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Thủ tục Explore trong SPSS có ưu điểm gì so với Descriptives?",
+  "options": [
+   "Không thể vẽ được biểu đồ Boxplot hay Histogram",
+   "Chỉ tính được giá trị trung bình duy nhất của toàn bộ dữ liệu",
+   "Chỉ áp dụng được cho biến định tính",
+   "Cho phép tính thống kê mô tả và nhận diện giá trị đặc biệt theo từng nhóm con (biến nhân tố) của dữ liệu"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 105,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chỉ tiêu 'Số CMND/CCCD' nên được mã hóa theo loại thang đo nào khi nhập liệu vào SPSS/Excel?",
+  "options": [
+   "Thang đo danh nghĩa",
+   "Thang đo khoảng",
+   "Thang đo thứ bậc",
+   "Thang đo tỷ lệ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 106,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = 5.67 + 0.83×X. Với X = 9, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "14.8",
+   "-1.8",
+   "13.14",
+   "58.5"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 107,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "What-If Analysis",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "What-If Analysis trả lời cho câu hỏi tổng quát nào trong phân tích kinh doanh?",
+  "options": [
+   "Hai biến định tính có liên hệ với nhau hay không?",
+   "Điều gì sẽ xảy ra nếu (What...If) một hoặc nhiều yếu tố đầu vào thay đổi?",
+   "Dữ liệu có phân phối chuẩn hay không?",
+   "Doanh nghiệp đã lãi hay lỗ trong quá khứ?"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 108,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Số Mode của một tập dữ liệu là gì?",
+  "options": [
+   "Giá trị chia tập dữ liệu đã sắp xếp thành hai phần bằng nhau",
+   "Giá trị xuất hiện với tần số nhiều nhất trong tập dữ liệu",
+   "Giá trị lớn nhất trừ giá trị nhỏ nhất",
+   "Giá trị trung bình cộng của tập dữ liệu"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 109,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Biến 'Trình độ học vấn (Tiểu học/THCS/THPT/Đại học)' được đo lường bằng loại thang đo nào?",
+  "options": [
+   "Thang đo khoảng",
+   "Thang đo thứ bậc",
+   "Thang đo tỷ lệ",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 110,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: MSSV001→Toán rời rạc, MSSV002→Cấu trúc dữ liệu, MSSV003→Cơ sở dữ liệu, MSSV004→Mạng máy tính, MSSV005→Tin học ứng dụng. Dùng công thức =VLOOKUP(\"MSSV002\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "Cấu trúc dữ liệu",
+   "Toán rời rạc",
+   "Cơ sở dữ liệu",
+   "Mạng máy tính"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 111,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Đồ thị SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Biểu đồ phân tán (Scatter) trong SPSS thường được dùng để làm gì trước khi chạy hồi quy tuyến tính?",
+  "options": [
+   "So sánh tỷ trọng đóng góp giữa các nhóm",
+   "Tính tần số xuất hiện của các giá trị",
+   "Kiểm định mối liên hệ giữa hai biến định tính",
+   "Quan sát trực quan xem có tồn tại quan hệ tuyến tính giữa hai biến định lượng hay không"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 112,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 105.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 122.000.000 đ, 92.000.000 đ. Với suất chiết khấu r = 9%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-84.361.165 đ",
+   "189.361.165 đ",
+   "84.361.165 đ",
+   "118.105.631 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 113,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thực đơn nào trong SPSS dùng để xây dựng các loại biểu đồ trực quan?",
+  "options": [
+   "Analyze",
+   "Transform",
+   "Graphs",
+   "Data"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 114,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [15, 29, 53, 67, 69, 72, 89]. Giá trị trung vị (Median) là bao nhiêu?",
+  "options": [
+   "67",
+   "89",
+   "15",
+   "56.29"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 115,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Query",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Power Query là công cụ của Microsoft dùng để hỗ trợ công việc gì?",
+  "options": [
+   "Trích xuất, chuyển đổi và tải dữ liệu (ETL) từ nhiều nguồn khác nhau",
+   "Xây dựng mô hình hồi quy tuyến tính",
+   "Tính toán chỉ số NPV và IRR cho dự án đầu tư",
+   "Kiểm định giả thuyết thống kê"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 116,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong quy trình xây dựng Dashboard, bước 'Tính toán giá trị' sử dụng nhóm hàm nào để tra cứu dữ liệu giữa các bảng?",
+  "options": [
+   "Hàm luận lý: IF, AND, OR",
+   "Hàm dò tìm: VLOOKUP, HLOOKUP, MATCH, INDEX",
+   "Hàm thống kê: SUMIFS, AVERAGEIFS, COUNTIFS",
+   "Hàm tài chính: NPV, IRR, PMT"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 117,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: HD001→1200000, HD002→3400000, HD003→2750000, HD004→980000, HD005→4500000. Dùng công thức =VLOOKUP(\"HD005\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "1200000",
+   "4500000",
+   "3400000",
+   "2750000"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 118,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Goal Seek",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong hộp thoại Goal Seek, mục 'By changing cell' dùng để khai báo điều gì?",
+  "options": [
+   "Ô chứa giá trị mục tiêu mong muốn",
+   "Ô chứa các ràng buộc của bài toán",
+   "Ô biến độc lập (x) mà Excel sẽ thay đổi giá trị để đạt mục tiêu",
+   "Ô chứa công thức kết quả cần đạt được"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 119,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 370.000.000 đ, dòng tiền thu về trong 4 năm lần lượt là: 133.000.000 đ, 124.000.000 đ, 105.000.000 đ, 83.000.000 đ. Với suất chiết khấu r = 14%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-53.066.563 đ",
+   "37.904.688 đ",
+   "332.095.312 đ",
+   "-37.904.688 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 120,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [27, 34, 49, 60, 70, 76, 80]. Giá trị trung vị (Median) là bao nhiêu?",
+  "options": [
+   "60",
+   "27",
+   "80",
+   "56.57"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 121,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS, sử dụng thủ tục Descriptives cho biến có 6 quan sát với giá trị: [2, 4, 4, 6, 8, 10]. Giá trị trung bình (Mean) của biến này là bao nhiêu?",
+  "options": [
+   "7.67",
+   "5.67",
+   "10",
+   "2.67"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 122,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chi phí cố định FC = 10.000.000 đ, chi phí biến đổi đơn vị VC = 11.000 đ/sản phẩm. Nếu doanh nghiệp dự kiến bán 132 sản phẩm, dùng Goal Seek để tìm giá bán hòa vốn P, kết quả P (làm tròn) là bao nhiêu?",
+  "options": [
+   "61.505 đ",
+   "86.758 đ",
+   "75.758 đ",
+   "104.109 đ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 123,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [14, 30, 42, 63, 85, 99]. Giá trị lớn nhất (Max) là bao nhiêu?",
+  "options": [
+   "52.5",
+   "14",
+   "99",
+   "55.5"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 124,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Hệ số R-Squared (R²) trong hồi quy tuyến tính thể hiện điều gì?",
+  "options": [
+   "Mức độ biến thiên của biến phụ thuộc được giải thích bởi (các) biến độc lập trong mẫu",
+   "Sai số chuẩn của các hệ số hồi quy",
+   "Mối liên hệ giữa hai biến định tính",
+   "Giá trị trung bình của biến phụ thuộc"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 125,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 98 người trả lời, phân bố theo nhóm 'Tiền mặt': 34 người, 'Chuyển khoản': 8 người, 'Thẻ tín dụng': 21 người, 'Ví điện tử': 35 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'Thẻ tín dụng' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "34.7%",
+   "35.7%",
+   "21.4%",
+   "8.2%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 126,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.001 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 127,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 49.000.000 đ, giá bán P = 181.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 66.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "271 sản phẩm",
+   "426 sản phẩm",
+   "742 sản phẩm",
+   "533 sản phẩm"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 128,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.296 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 129,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Phân tích tình huống",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "'Phân tích tình huống' (What...If) trong lập kế hoạch kinh doanh nhằm mục đích gì?",
+  "options": [
+   "Chỉ áp dụng khi dữ liệu có phân phối chuẩn",
+   "Chỉ để trình bày dữ liệu dưới dạng biểu đồ đẹp mắt",
+   "Chỉ để kiểm tra lỗi nhập liệu trong bảng tính",
+   "Trả lời câu hỏi 'điều gì xảy ra nếu...' để phân tích rủi ro và hỗ trợ ra quyết định"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 130,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 100.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 40.000.000 đ, 40.000.000 đ, 40.000.000 đ. Với suất chiết khấu r = 10%, giá trị NPV của dự án gần đúng là bao nhiêu (dùng hàm NPV của Excel)?",
+  "options": [
+   "99.474.080 đ",
+   "-788.881 đ",
+   "-525.920 đ",
+   "525.920 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 131,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Dữ liệu khảo sát dạng 'Loại hình doanh nghiệp (Tư nhân/Nhà nước/FDI)' phù hợp nhất với loại thang đo nào?",
+  "options": [
+   "Thang đo khoảng",
+   "Thang đo danh nghĩa",
+   "Thang đo tỷ lệ",
+   "Thang đo thứ bậc"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 132,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho bảng dò tìm gồm các cặp giá trị: A01→Giỏi, A02→Khá, A03→Trung bình, A04→Yếu. Sử dụng công thức =VLOOKUP(\"A02\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "Trung bình",
+   "Giỏi",
+   "Yếu",
+   "Khá"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 133,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chi phí cố định FC = 22.000.000 đ, chi phí biến đổi đơn vị VC = 12.000 đ/sản phẩm. Nếu doanh nghiệp dự kiến bán 457 sản phẩm, dùng Goal Seek để tìm giá bán hòa vốn P, kết quả P (làm tròn) là bao nhiêu?",
+  "options": [
+   "44.093 đ",
+   "60.140 đ",
+   "48.140 đ",
+   "72.168 đ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 134,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: HD001→1200000, HD002→3400000, HD003→2750000, HD004→980000, HD005→4500000. Dùng công thức =VLOOKUP(\"HD004\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "3400000",
+   "980000",
+   "2750000",
+   "1200000"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 135,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = 0.49. Nhận định nào đúng nhất?",
+  "options": [
+   "gần như không có tương quan tuyến tính",
+   "tương quan thuận (cùng chiều) ở mức trung bình",
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ",
+   "tương quan thuận (cùng chiều) và rất chặt chẽ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 136,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Biểu đồ Waterfall thường được dùng để thể hiện điều gì?",
+  "options": [
+   "Sự phân bố tần số của một biến định lượng",
+   "Tỷ lệ phần trăm của các thành phần trong một tổng thể duy nhất",
+   "Mối tương quan giữa hai biến định lượng",
+   "Sự thay đổi tăng/giảm của dữ liệu từ một vị trí (giá trị) ban đầu qua các giai đoạn"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 137,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu: [100, 110, 120, 130, 140]. Sử dụng hàm Excel phù hợp, giá trị trung bình (Mean) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "116.0",
+   "140",
+   "120.0",
+   "100"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 138,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Dữ liệu định lượng được thể hiện bằng loại thang đo nào?",
+  "options": [
+   "Chỉ thang đo danh nghĩa",
+   "Thang đo danh nghĩa và thang đo thứ bậc",
+   "Thang đo khoảng và thang đo tỷ lệ",
+   "Chỉ thang đo thứ bậc"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 139,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Biến 'Số lượng sản phẩm bán được' được đo lường bằng loại thang đo nào?",
+  "options": [
+   "Thang đo khoảng",
+   "Thang đo tỷ lệ",
+   "Thang đo thứ bậc",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 140,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Nếu hệ số Sig. của một biến độc lập trong bảng Coefficients lớn hơn mức ý nghĩa α, nên xử lý biến đó như thế nào?",
+  "options": [
+   "Xem xét loại bỏ biến đó khỏi mô hình vì không có ý nghĩa thống kê",
+   "Chuyển biến đó thành biến phụ thuộc mới",
+   "Nhân hệ số hồi quy của biến đó với 2 để hiệu chỉnh",
+   "Giữ nguyên biến vì Sig. càng lớn càng chứng tỏ biến quan trọng"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 141,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chi phí cố định FC = 30.000.000 đ, chi phí biến đổi đơn vị VC = 101.000 đ/sản phẩm. Nếu doanh nghiệp dự kiến bán 294 sản phẩm, dùng Goal Seek để tìm giá bán hòa vốn P, kết quả P (làm tròn) là bao nhiêu?",
+  "options": [
+   "203.041 đ",
+   "102.041 đ",
+   "243.649 đ",
+   "169.027 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 142,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Giả thuyết H0 trong kiểm định F của bảng ANOVA (hồi quy) là gì?",
+  "options": [
+   "Tất cả các hệ số hồi quy của mô hình đều bằng 0",
+   "Tồn tại ít nhất một hệ số hồi quy khác 0",
+   "Phương sai của sai số không đổi",
+   "Không có tự tương quan chuỗi bậc nhất"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 143,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 76.000.000 đ, dòng tiền thu về trong 4 năm lần lượt là: 112.000.000 đ, 107.000.000 đ, 25.000.000 đ, 92.000.000 đ. Với suất chiết khấu r = 12%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "261.561.914 đ",
+   "-185.561.914 đ",
+   "259.786.680 đ",
+   "185.561.914 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 144,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trong bảng Model Summary của hồi quy SPSS, chỉ số R (không phải R²) thể hiện điều gì?",
+  "options": [
+   "Giá trị kiểm định Durbin-Watson",
+   "Sai số chuẩn của ước lượng",
+   "Hệ số tương quan giữa biến độc lập và biến phụ thuộc",
+   "Phần trăm phương sai được giải thích bởi mô hình"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 145,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.008 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 146,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [11, 36, 48, 66, 72, 80, 81, 89]. Giá trị lớn nhất (Max) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "69.0",
+   "89",
+   "11",
+   "60.38"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 147,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Biến 'Thu nhập hàng tháng (triệu đồng)' được đo lường bằng loại thang đo nào?",
+  "options": [
+   "Thang đo thứ bậc",
+   "Thang đo khoảng",
+   "Thang đo danh nghĩa",
+   "Thang đo tỷ lệ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 148,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chi phí cố định FC = 11.000.000 đ, chi phí biến đổi đơn vị VC = 112.000 đ/sản phẩm. Nếu doanh nghiệp dự kiến bán 480 sản phẩm, dùng Goal Seek để tìm giá bán hòa vốn P, kết quả P (làm tròn) là bao nhiêu?",
+  "options": [
+   "134.917 đ",
+   "127.278 đ",
+   "161.900 đ",
+   "22.917 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 149,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Bảng kết hợp",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Custom Tables trong SPSS thường được dùng để làm gì?",
+  "options": [
+   "Kiểm định giả thuyết về hồi quy tuyến tính",
+   "Tính hệ số tương quan Pearson",
+   "Tạo bảng kết hợp nhiều biến định tính, hoặc kết hợp biến định tính với biến định lượng",
+   "Vẽ biểu đồ Waterfall"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 150,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Tương quan Spearman thường được áp dụng khi nào?",
+  "options": [
+   "Khi cả hai biến đều là biến định tính danh nghĩa",
+   "Khi tổng thể (dữ liệu) không có phân phối chuẩn",
+   "Chỉ khi cỡ mẫu lớn hơn 1000 quan sát",
+   "Khi dữ liệu có phân phối chuẩn hoàn hảo"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 151,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Thang đo mức độ quan trọng từ 1 (không quan trọng) đến 7 (rất quan trọng) trong khảo sát thuộc loại nào?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo thứ bậc",
+   "Thang đo danh nghĩa",
+   "Thang đo khoảng"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 152,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.89. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) ở mức trung bình",
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ",
+   "tương quan thuận (cùng chiều) và rất chặt chẽ",
+   "tương quan nghịch (ngược chiều) nhưng khá yếu"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 153,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Phương pháp ước lượng phổ biến để tìm các hệ số hồi quy (β0, β1...) trong hồi quy tuyến tính là gì?",
+  "options": [
+   "Phương pháp phân tích thành phần chính (PCA)",
+   "Phương pháp Chi-square",
+   "Phương pháp bình phương nhỏ nhất (OLS - Ordinary Least Squares)",
+   "Phương pháp lấy mẫu ngẫu nhiên phân tầng"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 154,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Chi phí - Doanh thu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trong bài toán điểm hòa vốn, tổng chi phí bao gồm:",
+  "options": [
+   "Chi phí cố định và chi phí biến đổi",
+   "Chi phí cố định và lợi nhuận mong muốn",
+   "Chỉ chi phí cố định",
+   "Chỉ chi phí biến đổi"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 155,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = -4.3 + 3.21×X. Với X = 9, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "-33.19",
+   "24.59",
+   "31.01",
+   "-9.81"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 156,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Nút tùy chọn Radiobutton trong Excel Dashboard có công dụng tương tự công cụ nào khác?",
+  "options": [
+   "Combobox (trình đơn thả xuống)",
+   "Data Table",
+   "Goal Seek",
+   "PivotChart"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 157,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thang đo nào chỉ dùng để phân loại đối tượng, không thể so sánh hơn kém?",
+  "options": [
+   "Thang đo khoảng",
+   "Thang đo tỷ lệ",
+   "Thang đo danh nghĩa",
+   "Thang đo thứ bậc"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 158,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu: [5, 8, 8, 10, 14, 20]. Sử dụng hàm Excel phù hợp, giá trị trung vị (Median) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "20",
+   "10.83",
+   "9.0",
+   "5"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 159,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hàm VLOOKUP dùng để làm gì?",
+  "options": [
+   "Đếm số lượng ô thỏa điều kiện",
+   "Tìm kiếm giá trị theo cột dọc trong một bảng dữ liệu",
+   "Tính giá trị trung bình có điều kiện",
+   "Tìm kiếm giá trị theo hàng ngang trong một bảng dữ liệu"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 160,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để thể hiện sự thay đổi lợi nhuận qua các giai đoạn từ vốn ban đầu đến lợi nhuận cuối kỳ, nên sử dụng loại biểu đồ nào là phù hợp nhất?",
+  "options": [
+   "Biểu đồ đường (Line chart)",
+   "Biểu đồ Box & Whisker",
+   "Biểu đồ Histogram",
+   "Biểu đồ Waterfall"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 161,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 71.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 26.000.000 đ, 57.000.000 đ. Với suất chiết khấu r = 8%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "72.942.387 đ",
+   "-1.942.387 đ",
+   "2.719.342 đ",
+   "1.942.387 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 162,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Với FC = 18.000.000 đ, giá bán P = 115.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 55.881 đ/sản phẩm, doanh thu tại điểm hòa vốn (làm tròn) là bao nhiêu?",
+  "options": [
+   "35.014.124 đ",
+   "26.260.593 đ",
+   "18.000.000 đ",
+   "45.518.361 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 163,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 60 người trả lời, phân bố theo nhóm 'Facebook': 10 người, 'Instagram': 9 người, 'TikTok': 13 người, 'Khác': 28 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'TikTok' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "46.7%",
+   "15.0%",
+   "21.7%",
+   "16.7%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 164,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 150.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 60.000.000 đ, 60.000.000 đ, 70.000.000 đ. Với suất chiết khấu r = 8%, giá trị NPV của dự án gần đúng là bao nhiêu (dùng hàm NPV của Excel)?",
+  "options": [
+   "18.846.212 đ",
+   "162.564.142 đ",
+   "12.564.142 đ",
+   "-12.564.142 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 165,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "IRR (tỷ suất sinh lời nội bộ) là mức lãi suất chiết khấu mà tại đó:",
+  "options": [
+   "Chi phí đầu tư ban đầu bằng 0",
+   "Dòng tiền hàng năm bằng nhau tuyệt đối",
+   "NPV của dự án bằng 0",
+   "NPV của dự án đạt giá trị lớn nhất"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 166,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: HD001→1200000, HD002→3400000, HD003→2750000, HD004→980000, HD005→4500000. Dùng công thức =VLOOKUP(\"HD002\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "2750000",
+   "1200000",
+   "980000",
+   "3400000"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 167,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao cần kiểm tra giả định 'phân phối chuẩn của phần dư' sau khi chạy hồi quy tuyến tính?",
+  "options": [
+   "Vì phân phối chuẩn của phần dư quyết định thang đo của biến độc lập",
+   "Vì đây là yêu cầu bắt buộc duy nhất để chạy được lệnh Analyze → Regression",
+   "Vì đây là một trong các giả định của mô hình hồi quy OLS; vi phạm giả định này có thể làm giảm độ tin cậy của các kiểm định thống kê (t, F)",
+   "Vì nếu phần dư không phân phối chuẩn thì R² sẽ luôn bằng 0"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 168,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [1, 9, 17, 68, 79]. Giá trị nhỏ nhất (Min) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "1",
+   "79",
+   "17",
+   "34.8"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 169,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Pivot",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hàm nào trong Power Pivot dùng để lấy giá trị liên quan từ một bảng khác đã có quan hệ (relationship)?",
+  "options": [
+   "VLOOKUP",
+   "SUMIFS",
+   "RELATED",
+   "INDEX"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 170,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Variable View trong SPSS thể hiện điều gì?",
+  "options": [
+   "Thông tin định nghĩa biến: nhãn biến, nhãn trị số, loại dữ liệu, thang đo, giá trị khuyết",
+   "Kết quả phân tích thống kê dạng bảng biểu",
+   "Biểu đồ trực quan của dữ liệu",
+   "Giá trị dữ liệu thực tế của từng quan sát"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 171,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có 50 người trả lời, phân theo nhóm: Giỏi có 8 người, Khá có 15 người, Trung bình có 20 người, Yếu có 7 người. Nếu dùng công thức =COUNTIF(vùng_dữ_liệu,\"Giỏi\")/50, tỷ lệ phần trăm (tần suất) nhóm 'Giỏi' là bao nhiêu?",
+  "options": [
+   "30.0%",
+   "16.0%",
+   "22.9%",
+   "18.0%"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 172,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chỉ tiêu 'Lượng mưa đo được (mm)' nên được mã hóa theo loại thang đo nào khi nhập liệu vào SPSS/Excel?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo khoảng",
+   "Thang đo thứ bậc",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 173,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = 1.63 + 2.54×X. Với X = 18, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "52.43",
+   "47.35",
+   "-44.09",
+   "75.06"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 174,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.15. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) nhưng khá yếu",
+   "tương quan thuận (cùng chiều) và khá chặt chẽ",
+   "gần như không có tương quan tuyến tính",
+   "tương quan thuận (cùng chiều) nhưng khá yếu"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 175,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: KH01→Hà Nội, KH02→Đà Nẵng, KH03→TP.HCM, KH04→Cần Thơ, KH05→Hải Phòng. Dùng công thức =VLOOKUP(\"KH01\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "TP.HCM",
+   "Cần Thơ",
+   "Hà Nội",
+   "Đà Nẵng"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 176,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao thủ tục Explore thường được ưu tiên sử dụng khi cần phát hiện giá trị bất thường (outlier) của dữ liệu?",
+  "options": [
+   "Vì Explore chỉ áp dụng được cho biến định tính nên dễ phát hiện lỗi nhập liệu",
+   "Vì Explore là thủ tục duy nhất trong SPSS có thể tính giá trị trung bình",
+   "Vì Explore tự động loại bỏ toàn bộ giá trị bất thường khỏi tập dữ liệu",
+   "Vì Explore cung cấp biểu đồ Boxplot và thống kê 5 giá trị lớn nhất/nhỏ nhất giúp nhận diện outlier trực quan"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 177,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 106 người trả lời, phân bố theo nhóm 'Facebook': 40 người, 'Instagram': 38 người, 'TikTok': 17 người, 'Khác': 11 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'TikTok' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "35.8%",
+   "10.4%",
+   "16.0%",
+   "37.7%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 178,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 315.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 101.000.000 đ, 138.000.000 đ. Với suất chiết khấu r = 8%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "103.168.724 đ",
+   "211.831.276 đ",
+   "-103.168.724 đ",
+   "-144.436.214 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 179,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 317.000.000 đ, dòng tiền thu về trong 4 năm lần lượt là: 116.000.000 đ, 72.000.000 đ, 145.000.000 đ, 138.000.000 đ. Với suất chiết khấu r = 10%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-51.155.181 đ",
+   "368.155.181 đ",
+   "51.155.181 đ",
+   "71.617.253 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 180,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Với FC = 9.000.000 đ, giá bán P = 176.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 130.344 đ/sản phẩm, doanh thu tại điểm hòa vốn (làm tròn) là bao nhiêu?",
+  "options": [
+   "45.102.506 đ",
+   "9.000.000 đ",
+   "26.020.676 đ",
+   "34.694.235 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 181,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 245.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 40.000.000 đ, 124.000.000 đ, 97.000.000 đ. Với suất chiết khấu r = 12%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-57.947.385 đ",
+   "41.390.989 đ",
+   "203.609.011 đ",
+   "-41.390.989 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 182,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.147 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 183,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chỉ tiêu 'Sản lượng thu hoạch (tấn)' nên được mã hóa theo loại thang đo nào khi nhập liệu vào SPSS/Excel?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo khoảng",
+   "Thang đo danh nghĩa",
+   "Thang đo thứ bậc"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 184,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Query",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Power Query có sẵn dưới dạng gì trong Excel?",
+  "options": [
+   "Một dịch vụ chỉ chạy trên nền web",
+   "Add-in (tiện ích bổ sung) tích hợp sẵn trong Excel",
+   "Chỉ là một hàm bảng tính đơn lẻ",
+   "Một ứng dụng cài đặt riêng biệt hoàn toàn độc lập"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 185,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Chi phí - Doanh thu",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Nếu chi phí cố định tăng lên trong khi giá bán và chi phí biến đổi đơn vị không đổi, sản lượng hòa vốn sẽ thay đổi như thế nào?",
+  "options": [
+   "Sản lượng hòa vốn giảm xuống",
+   "Sản lượng hòa vốn tăng lên",
+   "Doanh thu hòa vốn giảm xuống",
+   "Sản lượng hòa vốn không đổi"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 186,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Với FC = 6.000.000 đ, giá bán P = 181.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 80.278 đ/sản phẩm, doanh thu tại điểm hòa vốn (làm tròn) là bao nhiêu?",
+  "options": [
+   "8.086.615 đ",
+   "14.016.799 đ",
+   "6.000.000 đ",
+   "10.782.153 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 187,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = 3.35 + 0.2×X. Với X = 9, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "5.15",
+   "31.95",
+   "1.55",
+   "5.55"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 188,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Phép toán 'tính khoảng tứ trung vị' có thể thực hiện được với dữ liệu đo bằng thang đo nào?",
+  "options": [
+   "Chỉ thang đo danh nghĩa",
+   "Chỉ thang đo tỷ lệ",
+   "Thang đo thứ bậc trở lên (thứ bậc, khoảng, tỷ lệ)",
+   "Không thể thực hiện với bất kỳ thang đo nào"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 189,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Biến đổi dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Chức năng Recode trong SPSS dùng để làm gì?",
+  "options": [
+   "Mã hóa lại trị số dữ liệu, ví dụ giảm số biểu hiện của biến định tính hoặc chuyển biến định lượng thành định tính",
+   "Vẽ biểu đồ phân tán cho hai biến định lượng",
+   "Tính hệ số tương quan Pearson giữa hai biến",
+   "Kiểm định độ tin cậy thang đo Cronbach's Alpha"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 190,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Biểu đồ tần suất dạng thân và lá (stem-and-leaf) cùng nhóm với loại biểu đồ nào theo nội dung bài giảng Explore?",
+  "options": [
+   "Biểu đồ Scatter",
+   "Biểu đồ Waterfall",
+   "Histogram (nhật đồ tần số)",
+   "Biểu đồ Pie"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 191,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để so sánh doanh thu của 5 chi nhánh trong một quý, nên sử dụng loại biểu đồ nào là phù hợp nhất?",
+  "options": [
+   "Biểu đồ Box & Whisker",
+   "Biểu đồ đường (Line chart)",
+   "Biểu đồ cột (Bar/Column chart)",
+   "Biểu đồ phân tán (Scatter)"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 192,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Chức năng nào trong SPSS cho phép người dùng thay đổi các thiết lập mặc định của chương trình (như định dạng số, font chữ...)?",
+  "options": [
+   "File → Display Data File Information",
+   "Analyze → Reports",
+   "Data → Define Variable Properties",
+   "Edit → Options"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 193,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 105 người trả lời, phân bố theo nhóm 'Dưới 20 tuổi': 38 người, '20-30 tuổi': 30 người, '31-45 tuổi': 9 người, 'Trên 45 tuổi': 28 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm '31-45 tuổi' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "26.7%",
+   "36.2%",
+   "8.6%",
+   "28.6%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 194,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Slicer trong Excel PivotTable có chức năng chính là gì?",
+  "options": [
+   "Lọc dữ liệu trực quan cho PivotTable/PivotChart theo tiêu chí người dùng chọn",
+   "Tạo mối quan hệ one-to-many giữa các bảng",
+   "Chuyển đổi dữ liệu từ dạng văn bản sang dạng số",
+   "Tính tổng có điều kiện trên nhiều vùng dữ liệu"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 195,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [5, 18, 28, 38, 50, 60, 68, 94]. Giá trị lớn nhất (Max) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "94",
+   "44.0",
+   "5",
+   "45.12"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 196,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [23, 25, 27, 50, 97]. Giá trị nhỏ nhất (Min) là bao nhiêu?",
+  "options": [
+   "23",
+   "97",
+   "44.4",
+   "27"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 197,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Với FC = 36.000.000 đ, giá bán P = 63.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 31.070 đ/sản phẩm, doanh thu tại điểm hòa vốn (làm tròn) là bao nhiêu?",
+  "options": [
+   "36.000.000 đ",
+   "92.339.493 đ",
+   "53.272.784 đ",
+   "71.030.379 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 198,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = 4.49 + -1.78×X. Với X = 1, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "6.27",
+   "8.48",
+   "-0.85",
+   "2.71"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 199,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Thực đơn nào trong SPSS dùng để tạo biến mới từ biến có sẵn hoặc xử lý dữ liệu thiếu?",
+  "options": [
+   "Data",
+   "Transform",
+   "Graphs",
+   "Analyze"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 200,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Quy trình thực hiện tương quan Pearson trong SPSS là gì?",
+  "options": [
+   "Analyze → Descriptive Statistics → Explore",
+   "Graph → Legacy Dialogs → Scatter",
+   "Analyze → Regression → Linear",
+   "Analyze → Correlate → Bivariate"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 201,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để phân tích phân phối tần số của điểm thi giữa các sinh viên, nên sử dụng loại biểu đồ nào là phù hợp nhất?",
+  "options": [
+   "Biểu đồ phân tán (Scatter)",
+   "Biểu đồ Histogram",
+   "Biểu đồ Box & Whisker",
+   "Biểu đồ Waterfall"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 202,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.36. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) ở mức trung bình",
+   "gần như không có tương quan tuyến tính",
+   "tương quan nghịch (ngược chiều) nhưng khá yếu",
+   "tương quan thuận (cùng chiều) nhưng khá yếu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 203,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [12, 16, 20, 24, 31, 44, 45, 77]. Giá trị trung vị (Median) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "77",
+   "33.62",
+   "27.5",
+   "12"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 204,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Cú pháp hàm IRR trong Excel là gì?",
+  "options": [
+   "IRR(rate, values)",
+   "IRR(values, [guess])",
+   "IRR(nper, pmt, pv)",
+   "IRR(values, rate, [guess])"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 205,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 131.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 114.000.000 đ, 50.000.000 đ. Với suất chiết khấu r = 6%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-21.046.992 đ",
+   "29.465.789 đ",
+   "21.046.992 đ",
+   "152.046.992 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 206,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả hồi quy cho R-Squared = 0.448. Phát biểu nào diễn giải đúng ý nghĩa của hệ số này?",
+  "options": [
+   "Xác suất mô hình có ý nghĩa thống kê là 44.8%",
+   "Mô hình dự đoán chính xác 44.8% số quan sát trong mẫu",
+   "Hệ số tương quan giữa phần dư và biến phụ thuộc là 44.8%",
+   "Khoảng 44.8% sự biến thiên của biến phụ thuộc được giải thích bởi (các) biến độc lập trong mô hình"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 207,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.537 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 208,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Biến đổi dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Công cụ Visual Binning trong SPSS dùng để làm gì?",
+  "options": [
+   "Tính giá trị trung bình có điều kiện của một biến",
+   "Rời rạc hóa (chia khoảng) một biến định lượng liên tục thành các nhóm/khoảng giá trị",
+   "Kết hợp nhiều tập tin dữ liệu SPSS thành một tập tin duy nhất",
+   "Vẽ biểu đồ thân và lá (stem-and-leaf)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 209,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.049 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 210,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Cửa sổ nào trong SPSS thể hiện kết quả phân tích dữ liệu?",
+  "options": [
+   "Syntax Editor",
+   "Viewer",
+   "Chart Builder",
+   "Data Editor"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 211,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một sản phẩm có chi phí cố định FC = 8.000.000 đ, giá bán P = 40.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 25.000 đ/sản phẩm. Sản lượng hòa vốn (Q*) là bao nhiêu sản phẩm? (Dùng công thức Q* = FC/(P-VC))",
+  "options": [
+   "533 sản phẩm",
+   "200 sản phẩm",
+   "536 sản phẩm",
+   "320 sản phẩm"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 212,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Biến 'Điểm đánh giá mức độ quan trọng từ 1-7' được đo lường bằng loại thang đo nào?",
+  "options": [
+   "Thang đo danh nghĩa",
+   "Thang đo tỷ lệ",
+   "Thang đo thứ bậc",
+   "Thang đo khoảng"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 213,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trong bảng Coefficients của hồi quy SPSS, cột 'Beta' thể hiện điều gì?",
+  "options": [
+   "Giá trị kiểm định t chưa chuẩn hóa",
+   "Hệ số tương quan Pearson giữa các biến độc lập",
+   "Các hệ số hồi quy đã được chuẩn hóa, giúp so sánh mức độ tác động giữa các biến độc lập",
+   "Sai số chuẩn của hệ số hồi quy gốc"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 214,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.185 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 215,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 57 người trả lời, phân bố theo nhóm 'Dưới 20 tuổi': 14 người, '20-30 tuổi': 10 người, '31-45 tuổi': 7 người, 'Trên 45 tuổi': 26 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm '20-30 tuổi' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "12.3%",
+   "45.6%",
+   "24.6%",
+   "17.5%"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 216,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "What-If Analysis",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Ba công cụ chính thuộc nhóm What-If Analysis trong Excel là gì?",
+  "options": [
+   "Scenario Manager, VLOOKUP, INDEX",
+   "Goal Seek, Solver, PivotTable",
+   "Data Table, Power Query, Power Pivot",
+   "Goal Seek, Scenario Manager, Data Table"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 217,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chi phí cố định FC = 24.000.000 đ, chi phí biến đổi đơn vị VC = 138.000 đ/sản phẩm. Nếu doanh nghiệp dự kiến bán 587 sản phẩm, dùng Goal Seek để tìm giá bán hòa vốn P, kết quả P (làm tròn) là bao nhiêu?",
+  "options": [
+   "165.257 đ",
+   "214.663 đ",
+   "178.886 đ",
+   "40.886 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 218,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.1. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) nhưng khá yếu",
+   "tương quan nghịch (ngược chiều) ở mức trung bình",
+   "tương quan thuận (cùng chiều) và khá chặt chẽ",
+   "tương quan thuận (cùng chiều) ở mức trung bình"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 219,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: HD001→1200000, HD002→3400000, HD003→2750000, HD004→980000, HD005→4500000. Dùng công thức =VLOOKUP(\"HD001\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "3400000",
+   "1200000",
+   "2750000",
+   "980000"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 220,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 8.000.000 đ, giá bán P = 178.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 72.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "45 sản phẩm",
+   "94 sản phẩm",
+   "111 sản phẩm",
+   "75 sản phẩm"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 221,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Chi phí - Doanh thu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Chi phí biến đổi (Variable Cost) là loại chi phí có đặc điểm gì?",
+  "options": [
+   "Luôn lớn hơn chi phí cố định",
+   "Không đổi bất kể sản lượng sản xuất là bao nhiêu",
+   "Thay đổi tỷ lệ thuận theo sản lượng sản xuất/bán ra",
+   "Chỉ phát sinh một lần duy nhất khi bắt đầu dự án"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 222,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Bảng kết quả nào trong SPSS thể hiện giá trị Chi-square và Sig. của kiểm định mối liên hệ giữa 2 biến định tính?",
+  "options": [
+   "Bảng Chi-Square Tests (trong Crosstabs)",
+   "Bảng ANOVA",
+   "Bảng Model Summary",
+   "Bảng Coefficients"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 223,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao biểu đồ Pie (tròn) không phù hợp để so sánh nhiều bộ dữ liệu theo thời gian?",
+  "options": [
+   "Vì Excel không hỗ trợ vẽ Pie chart cho dữ liệu có trên 2 thành phần",
+   "Vì Pie chart yêu cầu dữ liệu phải có phân phối chuẩn",
+   "Vì Pie chart chỉ áp dụng được cho dữ liệu định lượng liên tục",
+   "Vì Pie chart chỉ thể hiện tỷ trọng thành phần trong MỘT tổng thể tại một thời điểm, không thể hiện được xu hướng thay đổi qua nhiều thời điểm"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 224,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Biến 'Mức độ hài lòng' (Hài lòng/Bình thường/Không hài lòng) thuộc loại thang đo nào?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo khoảng",
+   "Thang đo thứ bậc",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 225,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Dashboard (Bảng điều khiển) trong Excel thường được xây dựng nhằm mục đích chính nào?",
+  "options": [
+   "Lưu trữ dữ liệu thô chưa qua xử lý",
+   "Thay thế hoàn toàn cơ sở dữ liệu gốc",
+   "Tổng hợp và trình bày trực quan các số liệu quan trọng để hỗ trợ theo dõi, ra quyết định",
+   "Chỉ dùng để in ấn báo cáo giấy"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 226,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = -2.35 + 1.63×X. Với X = 18, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "-31.69",
+   "26.99",
+   "30.25",
+   "-12.96"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 227,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hệ số tương quan Pearson được dùng để đo lường điều gì?",
+  "options": [
+   "Sự khác biệt trung bình giữa nhiều nhóm",
+   "Mức độ phù hợp tổng thể của mô hình hồi quy đa biến",
+   "Mối liên hệ giữa hai biến định tính",
+   "Mức độ và chiều của mối liên hệ tuyến tính giữa hai biến định lượng"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 228,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Solver",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trước khi chạy Solver, add-in Solver cần được kích hoạt ở đâu trong Excel?",
+  "options": [
+   "Insert → Add-ins → Solver",
+   "Data → Sort & Filter → Solver",
+   "View → Macros → Solver",
+   "File → Options → Add-ins → Solver Add-in"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 229,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao nên dùng Adjusted R-Square thay vì R-Squared khi so sánh các mô hình hồi quy bội có số biến độc lập khác nhau?",
+  "options": [
+   "Vì R-Squared không thể tính được khi có nhiều hơn 1 biến độc lập",
+   "Vì R-Squared luôn tăng khi thêm biến độc lập dù biến đó không có ý nghĩa thống kê, còn Adjusted R-Square chỉ tăng khi biến thêm vào thực sự có ý nghĩa",
+   "Vì Adjusted R-Square luôn lớn hơn R-Squared trong mọi trường hợp",
+   "Vì Adjusted R-Square không phụ thuộc vào số quan sát"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 230,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Kiểm định Durbin-Watson trong hồi quy tuyến tính dùng để kiểm tra giả định nào?",
+  "options": [
+   "Phân phối chuẩn của phần dư",
+   "Tính độc lập của sai số (không có tự tương quan chuỗi bậc nhất)",
+   "Mối liên hệ tuyến tính giữa biến độc lập và phụ thuộc",
+   "Không tồn tại đa cộng tuyến giữa các biến độc lập"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 231,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Goal Seek",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Goal Seek được sử dụng để giải quyết bài toán dạng nào?",
+  "options": [
+   "Cho hàm số y = f(x), tìm x sao cho f(x) đạt một giá trị mục tiêu cho trước",
+   "So sánh nhiều kịch bản (kịch bản) khác nhau cùng lúc",
+   "Tìm giá trị lớn nhất/nhỏ nhất của hàm số với nhiều ràng buộc",
+   "Tính tương quan giữa hai biến định lượng"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 232,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao có thể nói người 40 tuổi gấp đôi tuổi người 20 tuổi nhưng không thể nói người có nhiệt độ 40°C 'nóng gấp đôi' người có nhiệt độ 20°C?",
+  "options": [
+   "Vì tuổi là thang đo tỷ lệ có điểm 0 tuyệt đối, còn nhiệt độ °C là thang đo khoảng không có điểm 0 tuyệt đối",
+   "Vì tuổi dùng thang đo danh nghĩa còn nhiệt độ dùng thang đo thứ bậc",
+   "Vì cả hai đều là thang đo khoảng nên không so sánh được",
+   "Vì tuổi là dữ liệu định tính còn nhiệt độ là dữ liệu định lượng"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 233,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: MSSV001→Toán rời rạc, MSSV002→Cấu trúc dữ liệu, MSSV003→Cơ sở dữ liệu, MSSV004→Mạng máy tính, MSSV005→Tin học ứng dụng. Dùng công thức =VLOOKUP(\"MSSV005\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "Toán rời rạc",
+   "Cấu trúc dữ liệu",
+   "Tin học ứng dụng",
+   "Cơ sở dữ liệu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 234,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = 0.42 + -1.98×X. Với X = 14, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "-27.3",
+   "28.14",
+   "-21.84",
+   "-31.26"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 235,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.46 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 236,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả tính toán cho một dự án đầu tư là NPV = -8.000.000 đ. Theo tiêu chí NPV, nên ra quyết định như thế nào?",
+  "options": [
+   "chấp nhận dự án vì NPV > 0",
+   "cần tính thêm IRR trước khi có thể ra bất kỳ kết luận nào về NPV",
+   "từ chối dự án vì NPV < 0",
+   "dự án hòa vốn về giá trị hiện tại, nhà đầu tư trung lập giữa việc thực hiện hoặc không"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 237,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Khác biệt cơ bản giữa phân tích tương quan và phân tích hồi quy là gì?",
+  "options": [
+   "Tương quan chỉ áp dụng cho dữ liệu định tính, hồi quy chỉ áp dụng cho dữ liệu định lượng",
+   "Tương quan cần cỡ mẫu lớn hơn nhiều so với hồi quy",
+   "Tương quan có tính đối xứng giữa 2 biến, còn hồi quy không có tính đối xứng (phân biệt biến phụ thuộc và độc lập)",
+   "Hồi quy luôn cho kết quả chính xác hơn tương quan"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 238,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = -3.51 + 1.43×X. Với X = 9, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "9.36",
+   "-18.72",
+   "-16.38",
+   "12.22"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 239,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Biến đổi dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Chức năng Count Value within Cases trong SPSS dùng để làm gì?",
+  "options": [
+   "Mã hóa lại thứ tự các biểu hiện của một biến định tính",
+   "Chuyển biến dạng Category có nhiều trị số thành biến dạng Dichotomy có 2 trị số",
+   "Chia biến định lượng thành các khoảng bằng nhau",
+   "Tính tần số xuất hiện của từng giá trị trong một biến"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 240,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [33, 52, 62, 77, 96]. Giá trị trung vị (Median) là bao nhiêu?",
+  "options": [
+   "33",
+   "64.0",
+   "96",
+   "62"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 241,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.88. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ",
+   "tương quan nghịch (ngược chiều) ở mức trung bình",
+   "tương quan thuận (cùng chiều) và rất chặt chẽ",
+   "tương quan nghịch (ngược chiều) và tương đối chặt chẽ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 242,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = 6.84 + -2.35×X. Với X = 8, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "25.64",
+   "-11.96",
+   "-16.66",
+   "35.92"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 243,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 24.000.000 đ, giá bán P = 161.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 57.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "149 sản phẩm",
+   "288 sản phẩm",
+   "231 sản phẩm",
+   "421 sản phẩm"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 244,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Hàm INDEX(Range, Row, Column) trả về kết quả dựa trên điều gì?",
+  "options": [
+   "Giá trị trung bình của toàn bộ vùng dữ liệu",
+   "Giá trị tại vị trí giao nhau của hàng và cột được chỉ định trong vùng dữ liệu",
+   "Vị trí xuất hiện đầu tiên của một giá trị trong vùng dữ liệu",
+   "Tổng các giá trị thỏa điều kiện trong vùng dữ liệu"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 245,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hàm HLOOKUP dùng để làm gì?",
+  "options": [
+   "Tìm kiếm giá trị theo cột dọc trong một bảng dữ liệu",
+   "Tìm kiếm giá trị theo hàng ngang trong một bảng dữ liệu",
+   "Đếm số lượng ô thỏa điều kiện",
+   "Tính tổng có điều kiện"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 246,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [22, 28, 29, 31, 64, 85]. Giá trị nhỏ nhất (Min) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "43.17",
+   "30.0",
+   "22",
+   "85"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 247,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 292.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 134.000.000 đ, 60.000.000 đ, 41.000.000 đ. Với suất chiết khấu r = 9%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "86.903.898 đ",
+   "205.096.102 đ",
+   "-121.665.457 đ",
+   "-86.903.898 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 248,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hàm nào dùng để tính phương sai của toàn bộ tổng thể trong Excel?",
+  "options": [
+   "VAR.P",
+   "MEDIAN",
+   "STDEV.S",
+   "VAR.S"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 249,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = -0.7. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) và tương đối chặt chẽ",
+   "tương quan nghịch (ngược chiều) ở mức trung bình",
+   "gần như không có tương quan tuyến tính",
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 250,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Thực đơn (menu) nào trong SPSS chứa các công cụ phân tích thống kê như hồi quy, tương quan, kiểm định?",
+  "options": [
+   "Graphs",
+   "Analyze",
+   "Data",
+   "Transform"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 251,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 12.000.000 đ, giá bán P = 162.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 127.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "94 sản phẩm",
+   "429 sản phẩm",
+   "343 sản phẩm",
+   "74 sản phẩm"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 252,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 9.000.000 đ, giá bán P = 83.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 59.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "469 sản phẩm",
+   "153 sản phẩm",
+   "375 sản phẩm",
+   "108 sản phẩm"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 253,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Đối với hồi quy tuyến tính bội, giả định nào KHÔNG xuất hiện trong hồi quy đơn biến?",
+  "options": [
+   "Tồn tại quan hệ tuyến tính giữa biến độc lập và phụ thuộc",
+   "Phần dư có phân phối chuẩn",
+   "Không tồn tại đa cộng tuyến giữa các biến độc lập",
+   "Các giá trị của Y độc lập với nhau"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 254,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Quy trình thực hiện hồi quy tuyến tính trong SPSS là gì?",
+  "options": [
+   "Analyze → Correlate → Bivariate",
+   "Transform → Compute Variable",
+   "Analyze → Regression → Linear",
+   "Analyze → Descriptive Statistics → Frequencies"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 255,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 98.000.000 đ, dòng tiền thu về trong 4 năm lần lượt là: 123.000.000 đ, 47.000.000 đ, 64.000.000 đ, 44.000.000 đ. Với suất chiết khấu r = 8%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "195.062.547 đ",
+   "237.330.390 đ",
+   "-139.330.390 đ",
+   "139.330.390 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 256,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Công cụ nào trong Excel dùng để chuyển bảng tính thành 'Bảng dữ liệu' (Data Table) chính thức?",
+  "options": [
+   "Công cụ Table (menu Insert)",
+   "Power Pivot",
+   "Name Manager (menu Formula)",
+   "Goal Seek"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 257,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.285 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 258,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [39, 41, 59, 61, 68, 79, 82]. Giá trị trung bình (Mean) là bao nhiêu?",
+  "options": [
+   "39",
+   "82",
+   "61",
+   "61.29"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 259,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tập tin SPSS",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao SPSS có thể đọc được dữ liệu từ Excel (*.xls) hay Stata (*.dta)?",
+  "options": [
+   "Vì SPSS hỗ trợ mở/nhập nhiều định dạng tập tin từ các phần mềm khác ngoài định dạng .sav gốc",
+   "Vì tất cả phần mềm thống kê đều dùng chung một định dạng tập tin duy nhất",
+   "Vì Excel và Stata thực chất là các module con bên trong SPSS",
+   "Vì SPSS tự động chuyển các tập tin này thành *.sps trước khi đọc"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 260,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phương trình hồi quy tuyến tính: Ŷ = 2.16 + -0.73×X. Với X = 12, giá trị dự đoán Ŷ là bao nhiêu (làm tròn 2 chữ số)?",
+  "options": [
+   "10.92",
+   "-8.06",
+   "17.16",
+   "-6.6"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 261,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm luận lý",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Nhóm hàm luận lý phổ biến dùng trong tính toán bảng điều khiển gồm những hàm nào?",
+  "options": [
+   "IF, IFERROR, AND, OR",
+   "NPV, IRR, PMT",
+   "SUMIFS, AVERAGEIFS, COUNTIFS",
+   "VLOOKUP, HLOOKUP, MATCH, INDEX"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 262,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Biểu đồ nào dùng để khám phá và phân tích tần số phân bố của dữ liệu định lượng?",
+  "options": [
+   "Scatter chart",
+   "Waterfall chart",
+   "Histogram",
+   "Pie chart"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 263,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Dữ liệu định tính được thể hiện bằng loại thang đo nào?",
+  "options": [
+   "Chỉ thang đo danh nghĩa",
+   "Thang đo khoảng và thang đo tỷ lệ",
+   "Chỉ thang đo tỷ lệ",
+   "Thang đo danh nghĩa và thang đo thứ bậc"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 264,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [10, 21, 28, 52, 53, 58, 62, 66]. Giá trị trung bình (Mean) là bao nhiêu?",
+  "options": [
+   "43.75",
+   "10",
+   "52.5",
+   "66"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 265,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 118 người trả lời, phân bố theo nhóm 'Rất tốt': 13 người, 'Tốt': 33 người, 'Trung bình': 37 người, 'Kém': 35 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'Trung bình' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "31.4%",
+   "11.0%",
+   "29.7%",
+   "28.0%"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 266,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Nên chọn loại biểu đồ nào để so sánh doanh thu giữa các chi nhánh theo từng tháng?",
+  "options": [
+   "Biểu đồ cột (Bar/Column chart)",
+   "Biểu đồ Histogram",
+   "Biểu đồ Box & Whisker",
+   "Biểu đồ Waterfall"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 267,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Đồ thị SPSS",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong Bar Chart của SPSS, tùy chọn 'Clustered' dùng khi nào?",
+  "options": [
+   "Khi dữ liệu không có biến phân nhóm nào",
+   "Khi muốn biểu diễn một biến được chia nhóm bởi một biến khác, các thanh đứng kề nhau",
+   "Khi muốn các thanh chồng lên nhau thể hiện tỷ lệ tích lũy",
+   "Khi chỉ biểu diễn dữ liệu của một biến duy nhất"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 268,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 206.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 93.000.000 đ, 119.000.000 đ. Với suất chiết khấu r = 12%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "28.098.214 đ",
+   "177.901.786 đ",
+   "-39.337.500 đ",
+   "-28.098.214 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 269,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để thể hiện xu hướng doanh thu theo từng tháng trong năm, nên sử dụng loại biểu đồ nào là phù hợp nhất?",
+  "options": [
+   "Biểu đồ phân tán (Scatter)",
+   "Biểu đồ Histogram",
+   "Biểu đồ Box & Whisker",
+   "Biểu đồ đường (Line chart)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 270,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Để so sánh phân bố (min, max, trung vị, tứ phân vị) điểm số giữa 3 lớp học, nên sử dụng loại biểu đồ nào là phù hợp nhất?",
+  "options": [
+   "Biểu đồ Histogram",
+   "Biểu đồ Box & Whisker",
+   "Biểu đồ cột (Bar/Column chart)",
+   "Biểu đồ Waterfall"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 271,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Trong SPSS, muốn thống kê mô tả kết hợp theo nhóm (ví dụ: tuổi trung bình theo giới tính), nên dùng thủ tục nào là phù hợp nhất?",
+  "options": [
+   "Compute Variable",
+   "Select Cases",
+   "Explore (hoặc Means)",
+   "Frequencies"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 272,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả tính toán cho một dự án đầu tư là NPV = 50.000.000 đ. Theo tiêu chí NPV, nên ra quyết định như thế nào?",
+  "options": [
+   "cần tính thêm IRR trước khi có thể ra bất kỳ kết luận nào về NPV",
+   "dự án hòa vốn về giá trị hiện tại, nhà đầu tư trung lập giữa việc thực hiện hoặc không",
+   "từ chối dự án vì NPV < 0",
+   "chấp nhận dự án vì NPV > 0"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 273,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = 0.93. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) nhưng khá yếu",
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ",
+   "tương quan thuận (cùng chiều) nhưng khá yếu",
+   "tương quan thuận (cùng chiều) và rất chặt chẽ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 274,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [55, 58, 63, 72, 83, 90, 95, 96, 99]. Giá trị nhỏ nhất (Min) là bao nhiêu?",
+  "options": [
+   "99",
+   "55",
+   "83",
+   "79.0"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 275,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = 0.57. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan thuận (cùng chiều) ở mức trung bình",
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ",
+   "tương quan nghịch (ngược chiều) ở mức trung bình",
+   "tương quan thuận (cùng chiều) và rất chặt chẽ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 276,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả hồi quy cho R-Squared = 0.189. Phát biểu nào diễn giải đúng ý nghĩa của hệ số này?",
+  "options": [
+   "Mô hình dự đoán chính xác 18.9% số quan sát trong mẫu",
+   "Xác suất mô hình có ý nghĩa thống kê là 18.9%",
+   "Khoảng 18.9% sự biến thiên của biến phụ thuộc được giải thích bởi (các) biến độc lập trong mô hình",
+   "Hệ số tương quan giữa phần dư và biến phụ thuộc là 18.9%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 277,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Pivot",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong quan hệ 'one to many' của Power Pivot, bảng chứa khóa chính (primary key, không trùng lặp) được gọi là gì?",
+  "options": [
+   "Bảng tổng hợp (Summary Table)",
+   "Bảng tra cứu (Lookup Table)",
+   "Bảng giao dịch (Transaction Table)",
+   "Bảng trung gian (Bridge Table)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 278,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Chi-square có thể áp dụng cho cặp biến ở loại thang đo nào?",
+  "options": [
+   "Danh nghĩa - danh nghĩa hoặc danh nghĩa - thứ bậc",
+   "Chỉ áp dụng cho cặp biến tỷ lệ - tỷ lệ",
+   "Chỉ áp dụng cho cặp biến khoảng - khoảng",
+   "Chỉ áp dụng khi cả hai biến đều là biến định lượng liên tục"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 279,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Giả định 'phương sai sai số không đổi' trong hồi quy tuyến tính còn được gọi là gì?",
+  "options": [
+   "Phân phối chuẩn (normality)",
+   "Đa cộng tuyến (multicollinearity)",
+   "Tự tương quan (autocorrelation)",
+   "Phương sai đồng nhất (homoskedasticity)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 280,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Hàm MATCH thường được dùng kết hợp với INDEX nhằm mục đích gì?",
+  "options": [
+   "Đếm số lượng giá trị duy nhất trong một cột",
+   "Xác định vị trí (số thứ tự hàng/cột) của một giá trị để INDEX truy xuất kết quả tương ứng",
+   "Sắp xếp dữ liệu theo thứ tự tăng dần",
+   "Tính tổng có điều kiện trên nhiều vùng dữ liệu"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 281,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Phương pháp đại số xác định điểm hòa vốn dựa trên việc giải phương trình nào?",
+  "options": [
+   "Phương trình NPV = 0",
+   "Phương trình Chi-square = 0",
+   "Phương trình hồi quy tuyến tính Y = β0 + β1X",
+   "Phương trình Tổng doanh thu = Tổng chi phí"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 282,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Data Table",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Data Table hai biến (Two-variable Data Table) khác gì so với Data Table một biến?",
+  "options": [
+   "Data Table hai biến cho phép quan sát nhiều công thức theo nhiều biến không giới hạn",
+   "Data Table hai biến không thể kết hợp với hàm điều kiện IF",
+   "Data Table hai biến chỉ áp dụng được cho dữ liệu định tính",
+   "Data Table hai biến cho phép quan sát MỘT công thức thay đổi theo HAI biến đầu vào cùng lúc"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 283,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Biến đổi dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Recode Into Different Variables khác gì so với Recode Into Same Variables?",
+  "options": [
+   "Recode Into Different Variables chỉ áp dụng cho biến định lượng",
+   "Recode Into Different Variables tạo ra một biến mới, giữ nguyên biến gốc",
+   "Recode Into Different Variables ghi đè trực tiếp lên biến gốc",
+   "Cả hai đều xóa biến gốc sau khi mã hóa lại"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 284,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Hồi quy tuyến tính",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Hồi quy tuyến tính đơn biến mô hình hóa mối quan hệ giữa:",
+  "options": [
+   "Nhiều biến phụ thuộc và một biến độc lập",
+   "Một biến phụ thuộc (Y) và một biến độc lập (X)",
+   "Hai biến định tính với nhau",
+   "Một biến phụ thuộc và không có biến độc lập nào"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 285,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Hệ số tương quan Pearson r nhận giá trị trong khoảng nào?",
+  "options": [
+   "Từ 0 đến vô cực",
+   "Từ -1 đến 1",
+   "Từ -100 đến 100",
+   "Từ 0 đến 1"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 286,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng điều khiển",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Bước cuối cùng trong quy trình xây dựng Dashboard (theo 5 bước) là gì?",
+  "options": [
+   "Tạo bảng điều khiển (dùng PivotTable, PivotChart, Slicer và các công cụ trực quan)",
+   "Phác thảo cấu trúc bảng điều khiển",
+   "Xác định mục đích sử dụng",
+   "Chuẩn bị dữ liệu (thu thập, làm sạch, chuyển đổi)"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 287,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [45, 47, 64, 68, 82]. Giá trị lớn nhất (Max) là bao nhiêu?",
+  "options": [
+   "64",
+   "61.2",
+   "45",
+   "82"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 288,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một sản phẩm có chi phí cố định FC = 15.000.000 đ, giá bán P = 80.000 đ/sản phẩm. Chi phí biến đổi đơn vị bằng 70% giá bán. Sản lượng hòa vốn là bao nhiêu?",
+  "options": [
+   "625 sản phẩm",
+   "812 sản phẩm",
+   "312 sản phẩm",
+   "188 sản phẩm"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 289,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 316.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 99.000.000 đ, 67.000.000 đ, 147.000.000 đ. Với suất chiết khấu r = 12%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-97.388.839 đ",
+   "246.436.543 đ",
+   "69.563.457 đ",
+   "-69.563.457 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 290,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định Chi-square (hoặc tương quan Pearson) cho giá trị Sig. = 0.5 với mức ý nghĩa α = 0.05. Kết luận nào là đúng?",
+  "options": [
+   "Luôn bác bỏ H0 bất kể giá trị sig.",
+   "Bác bỏ H0 (hai biến có mối liên hệ với nhau)",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận hai biến có mối liên hệ)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 291,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Với chi phí cố định FC = 25.000.000 đ, giá bán P = 120.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 70.000 đ/sản phẩm, doanh thu tại điểm hòa vốn là bao nhiêu?",
+  "options": [
+   "25.000.000 đ",
+   "48.000.000 đ",
+   "72.000.000 đ",
+   "60.000.000 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 292,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Trong công thức VLOOKUP(value, Range, Col, Type), khi nào nên dùng Type = FALSE?",
+  "options": [
+   "Khi cần tìm kiếm chính xác (exact match) giá trị trong bảng",
+   "Khi bảng dữ liệu đã được sắp xếp tăng dần và chấp nhận tìm gần đúng",
+   "Khi muốn đếm số lượng giá trị trùng khớp",
+   "Khi muốn tìm theo hàng ngang thay vì cột dọc"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 293,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Biến 'Giới tính' (Nam/Nữ) thuộc loại thang đo nào?",
+  "options": [
+   "Thang đo thứ bậc",
+   "Thang đo khoảng",
+   "Thang đo tỷ lệ",
+   "Thang đo danh nghĩa"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 294,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [57, 64, 76, 87, 91]. Giá trị trung vị (Median) là bao nhiêu?",
+  "options": [
+   "57",
+   "75.0",
+   "91",
+   "76"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 295,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Scenario Manager",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Khi tạo một kịch bản (Scenario) mới trong Scenario Manager, người dùng cần khai báo những gì?",
+  "options": [
+   "Tên kịch bản và các ô thay đổi (Changing cells) cùng giá trị tương ứng cho từng ô",
+   "Chỉ cần khai báo tên kịch bản, giá trị sẽ được Excel tự sinh ngẫu nhiên",
+   "Cần viết mã VBA để định nghĩa kịch bản",
+   "Chỉ cần chọn một ô kết quả duy nhất, không cần khai báo ô đầu vào"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 296,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Query",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Ngôn ngữ được sử dụng bên trong Power Query để dịch các thao tác của người dùng là gì?",
+  "options": [
+   "M Code (ngôn ngữ M)",
+   "DAX",
+   "VBA",
+   "SQL"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 297,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Dữ liệu",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Ba khái niệm cơ bản thường được phân biệt khi nói về dữ liệu là gì?",
+  "options": [
+   "Thông tin, mô hình, thuật toán",
+   "Dữ liệu, biến số, thang đo",
+   "Dữ liệu, thông tin, tri thức",
+   "Tri thức, kỹ năng, thái độ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 298,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 66 người trả lời, phân bố theo nhóm 'Loại A': 15 người, 'Loại B': 6 người, 'Loại C': 38 người, 'Loại D': 7 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'Loại D' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "57.6%",
+   "9.1%",
+   "10.6%",
+   "22.7%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 299,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 86 người trả lời, phân bố theo nhóm 'Dưới 20 tuổi': 22 người, '20-30 tuổi': 26 người, '31-45 tuổi': 7 người, 'Trên 45 tuổi': 31 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm 'Dưới 20 tuổi' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "30.2%",
+   "8.1%",
+   "25.6%",
+   "36.0%"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 300,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một khảo sát có tổng cộng 75 người trả lời, phân bố theo nhóm 'Dưới 20 tuổi': 23 người, '20-30 tuổi': 20 người, '31-45 tuổi': 18 người, 'Trên 45 tuổi': 14 người. Dùng công thức COUNTIF/tổng số, tần suất (%) của nhóm '31-45 tuổi' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+  "options": [
+   "26.7%",
+   "24.0%",
+   "30.7%",
+   "18.7%"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 301,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [11, 13, 23, 51, 98]. Giá trị lớn nhất (Max) là bao nhiêu?",
+  "options": [
+   "39.2",
+   "23",
+   "11",
+   "98"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 302,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tập tin SPSS",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Tập tin dữ liệu của SPSS có phần mở rộng nào?",
+  "options": [
+   "*.sbs",
+   "*.sps",
+   "*.sav",
+   "*.spv"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 303,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = 0.72. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan nghịch (ngược chiều) và rất chặt chẽ",
+   "tương quan thuận (cùng chiều) và khá chặt chẽ",
+   "gần như không có tương quan tuyến tính",
+   "tương quan nghịch (ngược chiều) và tương đối chặt chẽ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 304,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Với FC = 23.000.000 đ, giá bán P = 179.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 69.033 đ/sản phẩm, doanh thu tại điểm hòa vốn (làm tròn) là bao nhiêu?",
+  "options": [
+   "37.438.504 đ",
+   "48.670.056 đ",
+   "28.078.878 đ",
+   "23.000.000 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 305,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Trong SPSS (thủ tục Descriptives/Explore), biến quan sát có giá trị: [26, 31, 46, 48, 50, 82, 83, 84]. Giá trị trung bình (Mean) là bao nhiêu?",
+  "options": [
+   "56.25",
+   "26",
+   "49.0",
+   "84"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 306,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Hàm dò tìm",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Bảng dò tìm gồm: KH01→Hà Nội, KH02→Đà Nẵng, KH03→TP.HCM, KH04→Cần Thơ, KH05→Hải Phòng. Dùng công thức =VLOOKUP(\"KH03\", vùng_bảng, 2, FALSE), kết quả trả về là gì?",
+  "options": [
+   "TP.HCM",
+   "Cần Thơ",
+   "Đà Nẵng",
+   "Hà Nội"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 307,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Scenario Manager",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Scenario Manager (Quản lý kịch bản) trong Excel dùng để làm gì?",
+  "options": [
+   "Tối ưu hóa hàm mục tiêu có ràng buộc",
+   "So sánh kết quả của nhiều kịch bản (bộ giá trị đầu vào khác nhau) trên cùng một mô hình tính toán",
+   "Tìm giá trị x để đạt được một kết quả mục tiêu duy nhất",
+   "Vẽ biểu đồ hòa vốn"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 308,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Với chi phí cố định FC = 8.000.000 đ, giá bán P = 40.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 25.000 đ/sản phẩm, doanh thu tại điểm hòa vốn là bao nhiêu?",
+  "options": [
+   "21.333.333 đ",
+   "25.600.000 đ",
+   "17.066.667 đ",
+   "8.000.000 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 309,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [8, 13, 46, 76, 91]. Giá trị nhỏ nhất (Min) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "91",
+   "46",
+   "46.8",
+   "8"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 310,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 41.000.000 đ, giá bán P = 241.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 173.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "603 sản phẩm",
+   "170 sản phẩm",
+   "754 sản phẩm",
+   "237 sản phẩm"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 311,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Solver",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Solver trong Excel được dùng để giải quyết loại bài toán nào?",
+  "options": [
+   "Thống kê tần số xuất hiện của dữ liệu định tính",
+   "Tìm kiếm giá trị theo cột hoặc hàng trong bảng dữ liệu",
+   "Bài toán tối ưu hóa (tìm giá trị lớn nhất/nhỏ nhất) có các ràng buộc",
+   "Kiểm định mối liên hệ giữa hai biến định tính"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 312,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Giao diện SPSS",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Thực đơn nào trong SPSS dùng để định nghĩa đặc trưng biến, sắp xếp và biến đổi quan sát/biến?",
+  "options": [
+   "Transform",
+   "Analyze",
+   "Graphs",
+   "Data"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 313,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Vì sao công cụ Histogram (Data Analysis) thường được ưa chuộng hơn việc tự tính tần số thủ công bằng COUNTIF?",
+  "options": [
+   "Vì COUNTIF không thể sử dụng để đếm bất kỳ loại dữ liệu nào",
+   "Vì Histogram tự động chia khoảng (bin) và vẽ biểu đồ tần số trực quan chỉ trong một thao tác",
+   "Vì Histogram áp dụng được cho dữ liệu định tính còn COUNTIF thì không",
+   "Vì Histogram cho kết quả chính xác hơn COUNTIF về mặt toán học"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 314,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Phương sai (Variance) đo lường điều gì của một tập dữ liệu định lượng?",
+  "options": [
+   "Mức độ phân tán (biến động) của dữ liệu quanh giá trị trung bình",
+   "Khoảng cách giữa giá trị lớn nhất và nhỏ nhất",
+   "Giá trị xuất hiện nhiều nhất trong tập dữ liệu",
+   "Giá trị chia đôi tập dữ liệu đã sắp xếp"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 315,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Chi phí cố định FC = 40.000.000 đ, chi phí biến đổi đơn vị VC = 78.000 đ/sản phẩm. Nếu doanh nghiệp dự kiến bán 181 sản phẩm, dùng Goal Seek để tìm giá bán hòa vốn P, kết quả P (làm tròn) là bao nhiêu?",
+  "options": [
+   "298.994 đ",
+   "358.793 đ",
+   "220.994 đ",
+   "225.330 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 316,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Tương quan",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Phân tích tương quan Pearson giữa hai biến định lượng cho hệ số r = 0.92. Nhận định nào đúng nhất?",
+  "options": [
+   "tương quan thuận (cùng chiều) nhưng khá yếu",
+   "tương quan thuận (cùng chiều) và rất chặt chẽ",
+   "tương quan thuận (cùng chiều) ở mức trung bình",
+   "tương quan nghịch (ngược chiều) và tương đối chặt chẽ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 317,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.424 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 318,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thang đo",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thang đo nào hỗ trợ đầy đủ các phép tính cộng, trừ, nhân, chia và có điểm 0 tuyệt đối?",
+  "options": [
+   "Thang đo tỷ lệ",
+   "Thang đo thứ bậc",
+   "Thang đo danh nghĩa",
+   "Thang đo khoảng"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 319,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 96.000.000 đ, dòng tiền thu về trong 4 năm lần lượt là: 115.000.000 đ, 75.000.000 đ, 94.000.000 đ, 96.000.000 đ. Với suất chiết khấu r = 10%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "-206.721.809 đ",
+   "302.721.809 đ",
+   "289.410.532 đ",
+   "206.721.809 đ"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 320,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê tần số",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Để thống kê tần số cho dữ liệu định lượng có ít hơn 10 giá trị phân biệt, công cụ nào có thể áp dụng tương tự dữ liệu định tính?",
+  "options": [
+   "Chỉ có thể dùng Regression",
+   "Chỉ có thể dùng Chi-square",
+   "Countif / Frequency / Histogram",
+   "Chỉ có thể dùng NPV/IRR"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 321,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Kiểm định Chi-square",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Kết quả kiểm định thống kê (Chi-square/tương quan/hồi quy) cho giá trị Sig. = 0.383 với mức ý nghĩa α = 0.05. Kết luận nào đúng?",
+  "options": [
+   "Không thể kết luận nếu chưa biết cỡ mẫu nghiên cứu",
+   "Bác bỏ H0 (kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Chấp nhận H0 (chưa đủ cơ sở kết luận có mối liên hệ / có ý nghĩa thống kê)",
+   "Luôn bác bỏ H0 bất kể giá trị Sig. tính được"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 322,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 300.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 120.000.000 đ, 130.000.000 đ, 140.000.000 đ. Với suất chiết khấu r = 10%, giá trị NPV của dự án gần đúng là bao nhiêu (dùng hàm NPV của Excel)?",
+  "options": [
+   "21.712.998 đ",
+   "321.712.998 đ",
+   "32.569.497 đ",
+   "-21.712.998 đ"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 323,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thống kê mô tả (Descriptive Statistics) áp dụng chủ yếu cho loại dữ liệu nào?",
+  "options": [
+   "Chỉ dữ liệu thang đo danh nghĩa",
+   "Dữ liệu định lượng (thang đo khoảng, tỷ lệ)",
+   "Chỉ dữ liệu dạng văn bản",
+   "Dữ liệu định tính (thang đo danh nghĩa)"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 324,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 229.000.000 đ, dòng tiền thu về trong 2 năm lần lượt là: 60.000.000 đ, 47.000.000 đ. Với suất chiết khấu r = 9%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "94.604.831 đ",
+   "-188.153.236 đ",
+   "-134.395.169 đ",
+   "134.395.169 đ"
+  ],
+  "correct_index": 2
+ },
+ {
+  "id": 325,
+  "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+  "topic": "Thống kê mô tả",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Thủ tục Frequencies trong SPSS (Analyze → Descriptive Statistics → Frequencies) dùng để làm gì?",
+  "options": [
+   "Xây dựng mô hình hồi quy tuyến tính đơn biến",
+   "Tính hệ số tương quan Spearman giữa hai biến",
+   "Kiểm định mối liên hệ giữa hai biến định tính bằng Chi-square",
+   "Thống kê số lượng đối tượng theo từng biểu hiện và tính các thông số thống kê mô tả liên quan"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 326,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Bảng kết hợp",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Bảng kết hợp (bảng chéo) dùng để thống kê mô tả/tần số của một biến theo:",
+  "options": [
+   "Vị trí địa lý của dữ liệu",
+   "Một hoặc nhiều biến phân loại (chia nhóm) khác",
+   "Chỉ một biến duy nhất không phân loại",
+   "Thứ tự thời gian phát sinh dữ liệu"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 327,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Điểm hòa vốn",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Doanh nghiệp sản xuất một loại sản phẩm với chi phí cố định FC = 30.000.000 đ, giá bán P = 222.000 đ/sản phẩm, chi phí biến đổi đơn vị VC = 163.000 đ/sản phẩm. Sản lượng hòa vốn Q* (làm tròn) là bao nhiêu sản phẩm?",
+  "options": [
+   "508 sản phẩm",
+   "184 sản phẩm",
+   "636 sản phẩm",
+   "135 sản phẩm"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 328,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "Solver",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Thành phần 'Variable cells' (ô biến quyết định) trong Solver dùng để khai báo điều gì?",
+  "options": [
+   "Các ô chứa giá trị mà Solver sẽ thay đổi để tìm lời giải tối ưu",
+   "Ô chứa kết quả hàm mục tiêu cần tối ưu hóa",
+   "Các điều kiện ràng buộc mà lời giải phải thỏa mãn",
+   "Phương pháp giải được Solver sử dụng (Simplex LP, GRG Nonlinear...)"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 329,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Đồ thị",
+  "bloom": 1,
+  "bloom_name": "Ghi nhớ",
+  "question": "Biểu đồ Box & Whisker (hộp và râu) thể hiện điều gì của tập dữ liệu?",
+  "options": [
+   "Sự phân bố dữ liệu gồm giá trị nhỏ nhất, lớn nhất, trung vị và các tứ phân vị",
+   "Tỷ trọng đóng góp của từng thành phần trong tổng thể",
+   "Mối quan hệ tuyến tính giữa hai biến định lượng",
+   "Xu hướng thay đổi của dữ liệu theo thời gian"
+  ],
+  "correct_index": 0
+ },
+ {
+  "id": 330,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Thống kê mô tả",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Cho tập dữ liệu quan sát: [4, 12, 21, 25, 55, 65, 97]. Giá trị trung vị (Median) của tập dữ liệu này là bao nhiêu?",
+  "options": [
+   "4",
+   "39.86",
+   "97",
+   "25"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 331,
+  "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+  "topic": "Power Query",
+  "bloom": 2,
+  "bloom_name": "Hiểu",
+  "question": "Khi tải nhiều tập tin từ một thư mục vào Power Query, thao tác nào giúp gộp toàn bộ các tập tin thành một bảng dữ liệu duy nhất?",
+  "options": [
+   "Close & Load to → Only Create Connection",
+   "Manage Relationships",
+   "Add to Data Model",
+   "Combine → Combine & Transform Data"
+  ],
+  "correct_index": 3
+ },
+ {
+  "id": 332,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 258.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 58.000.000 đ, 63.000.000 đ, 26.000.000 đ. Với suất chiết khấu r = 14%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "116.902.907 đ",
+   "-141.097.093 đ",
+   "141.097.093 đ",
+   "-197.535.931 đ"
+  ],
+  "correct_index": 1
+ },
+ {
+  "id": 333,
+  "chapter": "Chương 2 - Giải các bài toán kinh tế",
+  "topic": "NPV & IRR",
+  "bloom": 3,
+  "bloom_name": "Vận dụng",
+  "question": "Một dự án đầu tư ban đầu 270.000.000 đ, dòng tiền thu về trong 3 năm lần lượt là: 38.000.000 đ, 60.000.000 đ, 145.000.000 đ. Với suất chiết khấu r = 9%, NPV của dự án (làm tròn, dùng hàm NPV Excel) gần đúng bằng bao nhiêu?",
+  "options": [
+   "197.329.790 đ",
+   "-101.738.295 đ",
+   "-72.670.210 đ",
+   "72.670.210 đ"
+  ],
+  "correct_index": 2
+ }
+]

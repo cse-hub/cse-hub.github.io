@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSE Hub — Ôn tập trắc nghiệm</title>
+<style>
+  :root{
+    --ink:#12151c;
+    --paper:#f6f4ee;
+    --panel:#ffffff;
+    --line:#dcd7c8;
+    --navy:#1b2a4a;
+    --navy-2:#243a63;
+    --amber:#c8792a;
+    --amber-2:#e0973f;
+    --muted:#6b6f7a;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(27,42,74,0.07) 1px, transparent 0);
+    background-size: 22px 22px;
+    color:var(--ink);
+    font-family:'Inter','Segoe UI',system-ui,sans-serif;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:48px 20px;
+  }
+  header{
+    text-align:center;
+    margin-bottom:40px;
+  }
+  h1{
+    font-size:2rem;
+    margin:0 0 8px;
+    color:var(--navy);
+    letter-spacing:-0.02em;
+  }
+  header p{
+    color:var(--muted);
+    margin:0;
+  }
+  .courses{
+    width:100%;
+    max-width:640px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  a.course-card{
+    display:block;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:20px 24px;
+    text-decoration:none;
+    color:inherit;
+    box-shadow:0 1px 2px rgba(18,21,28,0.04);
+    transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+  }
+  a.course-card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(18,21,28,0.08);
+    border-color:var(--amber-2);
+  }
+  .course-code{
+    display:inline-block;
+    font-family:'JetBrains Mono','SFMono-Regular',Consolas,monospace;
+    font-size:0.75rem;
+    font-weight:600;
+    color:var(--navy-2);
+    background:rgba(27,42,74,0.08);
+    padding:2px 8px;
+    border-radius:4px;
+    margin-bottom:8px;
+    letter-spacing:0.04em;
+  }
+  .course-title{
+    font-size:1.15rem;
+    font-weight:600;
+    margin:0 0 4px;
+  }
+  .course-desc{
+    color:var(--muted);
+    font-size:0.92rem;
+    margin:0;
+  }
+  footer{
+    margin-top:48px;
+    color:var(--muted);
+    font-size:0.85rem;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>CSE Hub</h1>
+    <p>Ngân hàng câu hỏi &amp; luyện tập trắc nghiệm cho các môn học</p>
+  </header>
+
+  <div class="courses">
+    <a class="course-card" href="THUD/">
+      <span class="course-code">THUD</span>
+      <p class="course-title">Tin học ứng dụng</p>
+      <p class="course-desc">Practice Arena — ngân hàng 333 câu hỏi trắc nghiệm</p>
+    </a>
+  </div>
+
+  <footer>Thêm môn học sẽ được cập nhật tại đây.</footer>
+</body>
+</html>
