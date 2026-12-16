@@ -45,11 +45,11 @@
   .cluster .halo{fill-opacity:.07;}
   .cluster .orbit{fill:none;stroke-dasharray:3 5;stroke-opacity:.5;stroke-width:1.4;}
   .cluster .link{stroke-opacity:.35;stroke-width:1.6;}
-  .hub-num{font-weight:800;fill:#fff;pointer-events:none;}
-  .hub-lbl{font-size:9px;font-weight:700;letter-spacing:.14em;fill:rgba(255,255,255,.85);pointer-events:none;}
+  .hub-num{font-weight:800;pointer-events:none;}
+  .hub-lbl{font-size:9px;font-weight:700;letter-spacing:.14em;pointer-events:none;}
   .mem{cursor:pointer;outline:none;}
   .mem .face{stroke:#fff;stroke-width:2.2;}
-  .mem .ini{fill:#fff;font-weight:700;pointer-events:none;}
+  .mem .ini{font-weight:700;pointer-events:none;}
   .mem .nm{fill:var(--ink);font-size:11px;font-weight:600;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;}
   .mem:focus .face,.mem:hover .face{stroke:var(--ink);}
   .mem.dim{opacity:.15;}
@@ -63,16 +63,29 @@
   #tip{position:absolute;pointer-events:none;background:var(--navy);color:#fff;font-size:0.85rem;padding:6px 10px;
     border-radius:6px;white-space:nowrap;opacity:0;transition:opacity .1s;transform:translate(-50%,-115%);}
   #tip .m{font-family:var(--mono);font-size:0.8rem;opacity:.85;}
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
-  @media (max-width:720px){ .cards{grid-template-columns:repeat(2,1fr);} }
-  @media (max-width:460px){ .cards{grid-template-columns:1fr;} }
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:4px solid var(--c,var(--navy));}
-  .card h2{font-size:1rem;margin:0 0 8px;color:var(--navy);display:flex;justify-content:space-between;}
-  .card h2 span{font-weight:400;color:var(--muted);font-size:0.85rem;}
-  .card ol{margin:0;padding-left:20px;font-size:0.9rem;line-height:1.55;}
-  .card li .m{font-family:var(--mono);font-size:0.78rem;color:var(--muted);margin-left:6px;}
-  .card li.hit{background:#fff3e0;border-radius:4px;font-weight:600;}
-  .card.dim{opacity:.35;}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px;}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;}
+  .kpi .v{font-size:1.9rem;font-weight:800;color:var(--navy);line-height:1.1;}
+  .kpi .v small{font-size:0.85rem;font-weight:600;color:var(--muted);margin-left:4px;}
+  .kpi .l{font-size:0.82rem;color:var(--muted);margin-top:4px;}
+  .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;}
+  .chartbox{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px;position:relative;}
+  .chartbox h3{font-size:0.98rem;margin:0 0 2px;color:var(--navy);}
+  .chartbox .sub{font-size:0.8rem;color:var(--muted);margin:0 0 6px;}
+  .chartbox svg{display:block;width:100%;height:auto;overflow:visible;}
+  .axis text{font-size:11px;fill:var(--muted);}
+  .axis line,.axis path{stroke:var(--line);}
+  .grid line{stroke:#ece8dd;}
+  .vlabel{font-size:11px;font-weight:600;fill:var(--ink);}
+  .mark{cursor:pointer;}
+  .mark:hover{filter:brightness(1.08);}
+  .ctip{position:absolute;pointer-events:none;background:var(--navy);color:#fff;font-size:0.8rem;padding:5px 9px;border-radius:6px;
+    white-space:nowrap;opacity:0;transition:opacity .1s;transform:translate(-50%,-120%);}
+  details.tbl{margin-top:12px;font-size:0.88rem;}
+  details.tbl summary{cursor:pointer;color:var(--navy-2);font-weight:600;}
+  details.tbl table{border-collapse:collapse;margin-top:8px;}
+  details.tbl td,details.tbl th{border-bottom:1px solid var(--line);padding:4px 12px 4px 0;text-align:left;}
+  @media (max-width:520px){ .kpis{grid-template-columns:1fr;} }
   .expired{text-align:center;padding:42px 20px;background:var(--panel);border:1px dashed var(--line);border-radius:10px;margin-bottom:18px;}
   .expired .ic{font-size:2.4rem;}
   .expired h2{color:var(--navy);margin:8px 0 6px;font-size:1.25rem;}
@@ -100,11 +113,15 @@
   <div class="expired hidden" id="expired"><div class="ic">⏳</div><h2 id="expTitle">Danh sách nhóm đã hết hạn</h2>
     <p id="expText">Giảng viên đã ngừng chia sẻ danh sách này. Liên hệ giảng viên nếu cần xem lại.</p></div>
   <div class="panel" id="chartPanel"><div id="chart" role="img" aria-label="Sơ đồ các nhóm và thành viên"><div id="tip"></div></div></div>
-  <div class="cards" id="cards"></div>
+  <section id="stats">
+    <div class="kpis" id="kpis"></div>
+    <div class="charts" id="charts"></div>
+    <details class="tbl"><summary>Xem số liệu dạng bảng</summary><div id="tbl"></div></details>
+  </section>
 
   <div class="note">
     Dữ liệu đọc trực tiếp từ Google Sheet của lớp mỗi khi mở trang, chỉ hiển thị họ tên và 4 số cuối MSSV.
-    Khi giảng viên ngừng chia sẻ Sheet, trang báo danh sách đã hết hạn.
+    Khi giảng viên ngừng chia sẻ Sheet, trang báo danh sách đã hết hạn. Thứ tự đăng ký chỉ hiển thị thời gian tương đối.
     Thêm lớp mới: thêm một dòng vào danh sách <code>CLASSES</code> trong trang (tên file Sheet + mã Sheet).
   </div>
 </div>
@@ -118,8 +135,16 @@
   var CLASSES = [
     { name: 'ITS301_2611_1_D07_DS_Nhóm', sheet: '1367f5VGSm9VRG6hic7gpBTSkwVjIVGDu8zbVr2a-ujc', tab: 'DS_Nhóm' }
   ];
-  var COLORS = ['#2b5fa8','#c8792a','#2f7a4f','#8a3d8f','#b5432f','#1f8a8a','#7a6a1f','#5b4fb5','#a8456b','#3f6f2a',
-                '#245b7a','#9a5a20'];
+  // Bảng màu phân loại đã kiểm định (8 màu chuẩn + tím cho nhóm 9); nhóm thứ 10+ dùng màu trung tính,
+  // vẫn phân biệt bằng số nhóm in trên cụm.
+  var COLORS = ['#257de0','#f47230','#00b894','#f2a600','#ee7fac','#008a17','#6a4ce2','#ec4647','#9b4dca'];
+  var NEUTRAL = '#6b6f7a';
+  function inkOn(hex){  // chữ trắng hay chữ tối trên nền màu (theo độ tương phản WCAG)
+    var c = [1, 3, 5].map(function(i){ var v = parseInt(hex.substr(i, 2), 16) / 255;
+      return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+    var L = 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+    return (1.05 / (L + 0.05)) >= 4.5 ? '#ffffff' : '#191919';
+  }
 
   var $ = function(id){ return document.getElementById(id); };
   var groups = [];
@@ -129,6 +154,14 @@
   function mask(mssv){ var d = String(mssv || '').replace(/\D/g,''); return d ? '****' + d.slice(-4) : ''; }
   // nhãn dưới avatar: tên đệm + tên (vd "Tường Vi"), tránh trùng khi chỉ lấy 1 chữ
   function given(name){ var p = String(name).trim().split(/\s+/); return p.slice(-2).join(' '); }
+
+  // "12/2/2026 16:17:15" (tháng/ngày/năm của Google; nếu số đầu > 12 thì hiểu ngày/tháng)
+  function parseTs(v){
+    var m = String(v || '').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})[ T]+(\d{1,2}):(\d{2})(?::(\d{2}))?/);
+    if (!m) return NaN;
+    var a = +m[1], b = +m[2], mo = a > 12 ? b : a, d = a > 12 ? a : b;
+    return new Date(+m[3], mo - 1, d, +m[4], +m[5], +(m[6] || 0)).getTime();
+  }
 
   // CSV có dấu nháy kép (Google gviz)
   function parseCSV(text){
@@ -152,25 +185,27 @@
   // Chỉ lấy MSSV, Họ tên, Nhóm; các cột khác (email, timestamp…) bỏ qua, không bao giờ hiển thị
   function toGroups(rows){
     var head = rows[0].map(function(h){ return fold(h).trim(); });
-    var iM = head.indexOf('mssv'), iN = head.indexOf('ho ten'), iG = head.indexOf('nhom');
+    var iM = head.indexOf('mssv'), iN = head.indexOf('ho ten'), iG = head.indexOf('nhom'), iT = head.indexOf('timestamp');
     if (iN < 0 || iG < 0) throw new Error('Sheet cần có cột "Họ tên" và "Nhóm"');
-    var by = {};
+    var by = {}, ts = {};
     rows.slice(1).forEach(function(r){
       var g = String(r[iG] || '').trim(), name = String(r[iN] || '').trim();
       if (!g || !name) return;
       (by[g] = by[g] || []).push({ name: name, m: iM >= 0 ? mask(r[iM]) : '' });
+      var t = iT >= 0 ? parseTs(r[iT]) : NaN;
+      if (!isNaN(t) && !(ts[g] <= t)) ts[g] = t;
     });
     return Object.keys(by).sort(function(a, b){
       var x = parseFloat(a), y = parseFloat(b);
       return (isNaN(x) || isNaN(y)) ? a.localeCompare(b) : x - y;
-    }).map(function(g, i){ return { id: g, label: 'Nhóm ' + g, color: COLORS[i % COLORS.length], members: by[g] }; });
+    }).map(function(g, i){ return { id: g, label: 'Nhóm ' + g, color: COLORS[i] || NEUTRAL, ts: ts[g], members: by[g] }; });
   }
 
   function setView(mode, cls){  // mode: 'ok' | 'expired' | 'offline' | 'error'
     var off = mode !== 'ok';
     $('expired').classList.toggle('hidden', !off);
     $('chartPanel').classList.toggle('hidden', off);
-    $('cards').classList.toggle('hidden', off);
+    $('stats').classList.toggle('hidden', off);
     $('q').disabled = off; $('replay').disabled = off;
     if (!off) return;
     groups = []; render(false);
@@ -230,7 +265,7 @@
     var box = $('chart'), tip = $('tip');
     if (spinTimer) { spinTimer.stop(); spinTimer = null; }
     d3.select(box).select('svg').remove();
-    $('cards').innerHTML = '';
+    $('kpis').innerHTML = $('charts').innerHTML = $('tbl').innerHTML = '';
     if (!groups.length) return;
 
     var W = Math.max(300, box.clientWidth);
@@ -263,8 +298,8 @@
       .attr('stroke', function(d){ return d.g.color; });
     var hub = inner.append('g').attr('class', 'hub');
     hub.append('circle').attr('r', hubR).attr('fill', function(d){ return d.g.color; }).attr('filter', 'url(#sh)');
-    hub.append('text').attr('class', 'hub-lbl').attr('text-anchor', 'middle').attr('y', -hubR * 0.38).text('NHÓM');
-    hub.append('text').attr('class', 'hub-num').attr('text-anchor', 'middle').attr('dy', '0.55em')
+    hub.append('text').attr('class', 'hub-lbl').attr('fill', function(d){ return inkOn(d.g.color); }).attr('fill-opacity', .8).attr('text-anchor', 'middle').attr('y', -hubR * 0.38).text('NHÓM');
+    hub.append('text').attr('class', 'hub-num').attr('fill', function(d){ return inkOn(d.g.color); }).attr('text-anchor', 'middle').attr('dy', '0.55em')
       .attr('font-size', Math.round(hubR * 0.95)).text(function(d){ return d.g.id; });
 
     var mem = spin.selectAll('g.mem').data(function(d){ return d.mems; }).join('g').attr('class', 'mem')
@@ -273,7 +308,7 @@
       .attr('transform', function(d){ return 'translate(' + d.x + ',' + d.y + ')'; });
     var up = mem.append('g').attr('class', 'up');
     up.append('circle').attr('class', 'face').attr('r', ar).attr('fill', function(d){ return d.g.color; }).attr('filter', 'url(#sh)');
-    up.append('text').attr('class', 'ini').attr('text-anchor', 'middle').attr('dy', '0.36em')
+    up.append('text').attr('class', 'ini').attr('fill', function(d){ return inkOn(d.g.color); }).attr('text-anchor', 'middle').attr('dy', '0.36em')
       .attr('font-size', Math.round(ar * 0.72)).text(function(d){ return initials(d.m.name); });
     up.append('text').attr('class', 'nm').attr('text-anchor', 'middle').attr('y', ar + 13).text(function(d){ return given(d.m.name); });
 
@@ -312,12 +347,103 @@
 
     if (animate && !REDUCE) play(); else applySpin();
 
-    $('cards').innerHTML = groups.map(function(g){
-      return '<div class="card" data-g="' + esc(g.id) + '" style="--c:' + g.color + '"><h2>' + esc(g.label) +
-        '<span>' + g.members.length + ' SV</span></h2><ol>' + g.members.map(function(m){
-          return '<li data-k="' + esc(fold(m.name + ' ' + m.m)) + '">' + esc(m.name) + '<span class="m">' + esc(m.m) + '</span></li>';
-        }).join('') + '</ol></div>';
-    }).join('');
+    renderStats();
+  }
+
+  // ── Thống kê dưới sơ đồ ───────────────────────────────────────────────────
+  function fmtDur(ms){
+    var m = Math.round(ms / 60000);
+    if (m < 1) return 'cùng lúc';
+    if (m < 60) return '+' + m + ' phút';
+    var h = Math.floor(m / 60), d = Math.floor(h / 24);
+    if (d >= 1) return '+' + d + ' ngày' + (h % 24 ? ' ' + (h % 24) + ' giờ' : '');
+    return '+' + h + ' giờ' + (m % 60 ? ' ' + (m % 60) + ' phút' : '');
+  }
+  function chartBox(title, sub){
+    var el = document.createElement('div'); el.className = 'chartbox';
+    el.innerHTML = '<h3>' + esc(title) + '</h3><p class="sub">' + esc(sub) + '</p><div class="ctip"></div>';
+    $('charts').appendChild(el); return el;
+  }
+  function tipOn(sel, box, html){
+    var tip = box.querySelector('.ctip');
+    sel.on('mousemove focus', function(ev, d){
+      var b = box.getBoundingClientRect(), r = this.getBoundingClientRect();
+      tip.innerHTML = html(d); tip.style.opacity = 1;
+      tip.style.left = (r.left + r.width / 2 - b.left) + 'px'; tip.style.top = (r.top - b.top) + 'px';
+    }).on('mouseleave blur', function(){ tip.style.opacity = 0; }).attr('tabindex', 0);
+  }
+  function grow(sel, attr, to){   // thanh mọc dần khi xuất hiện
+    if (REDUCE) { sel.attr(attr, to); return; }
+    sel.transition().delay(function(d, i){ return 150 + i * 70; }).duration(650).ease(d3.easeCubicOut).attr(attr, to);
+  }
+
+  function renderStats(){
+    var n = groups.reduce(function(s, g){ return s + g.members.length; }, 0);
+    var sizes = groups.map(function(g){ return g.members.length; });
+    var mn = d3.min(sizes), mx = d3.max(sizes);
+    $('kpis').innerHTML = [
+      [groups.length, '', 'nhóm'], [n, '', 'sinh viên'],
+      [mn === mx ? mn : mn + '-' + mx, mn === mx ? '(đều)' : '', 'thành viên mỗi nhóm']
+    ].map(function(k){ return '<div class="kpi"><div class="v">' + k[0] + (k[1] ? '<small>' + k[1] + '</small>' : '') +
+                               '</div><div class="l">' + k[2] + '</div></div>'; }).join('');
+
+    var rowsTbl = [];
+    // 1) Thứ tự đăng ký (nếu Sheet có Timestamp)
+    var withTs = groups.filter(function(g){ return !isNaN(g.ts) && g.ts !== undefined; });
+    if (withTs.length >= 2) {
+      var t0 = d3.min(withTs, function(g){ return g.ts; });
+      var order = withTs.slice().sort(function(a, b){ return a.ts - b.ts; });
+      var box = chartBox('Thứ tự nhóm đăng ký', 'Thời gian tính từ nhóm đăng ký đầu tiên');
+      var W = 460, rowH = 24, H = order.length * rowH + 30, L = 64, Rm = 76;
+      var x = d3.scaleLinear().domain([0, d3.max(order, function(g){ return g.ts - t0; }) || 1]).range([L, W - Rm]);
+      var svg = d3.select(box).append('svg').attr('viewBox', [0, 0, W, H]);
+      var y = function(i){ return 12 + i * rowH; };
+      svg.append('g').attr('class', 'grid').selectAll('line').data(order).join('line')
+        .attr('x1', L).attr('x2', W - Rm).attr('y1', function(d, i){ return y(i); }).attr('y2', function(d, i){ return y(i); });
+      svg.append('g').attr('class', 'axis').selectAll('text').data(order).join('text')
+        .attr('x', L - 10).attr('y', function(d, i){ return y(i); }).attr('dy', '0.35em').attr('text-anchor', 'end')
+        .style('font-weight', 600).style('fill', 'var(--ink)').text(function(d, i){ return (i + 1) + '. ' + d.label; });
+      var stem = svg.append('g').selectAll('line').data(order).join('line').attr('stroke', function(d){ return d.color; })
+        .attr('stroke-width', 2).attr('x1', L).attr('x2', L).attr('y1', function(d, i){ return y(i); }).attr('y2', function(d, i){ return y(i); });
+      grow(stem, 'x2', function(d){ return x(d.ts - t0); });
+      var dot = svg.append('g').selectAll('circle').data(order).join('circle').attr('class', 'mark')
+        .attr('r', 6).attr('stroke', '#fff').attr('stroke-width', 2).attr('fill', function(d){ return d.color; })
+        .attr('cx', L).attr('cy', function(d, i){ return y(i); });
+      grow(dot, 'cx', function(d){ return x(d.ts - t0); });
+      var lab = svg.append('g').selectAll('text').data(order).join('text').attr('class', 'vlabel')
+        .attr('y', function(d, i){ return y(i); }).attr('dy', '0.35em').attr('x', function(d){ return x(d.ts - t0) + 10; })
+        .text(function(d, i){ return i === 0 ? 'đầu tiên' : fmtDur(d.ts - t0); });
+      if (!REDUCE) lab.attr('opacity', 0).transition().delay(function(d, i){ return 600 + i * 70; }).duration(300).attr('opacity', 1);
+      tipOn(dot, box, function(d){ return esc(d.label) + ': ' + (d.ts === t0 ? 'đăng ký đầu tiên' : fmtDur(d.ts - t0) + ' sau nhóm đầu'); });
+      order.forEach(function(g, i){ rowsTbl.push([g.label, g.members.length, (i + 1) + ' (' + (g.ts === t0 ? 'đầu tiên' : fmtDur(g.ts - t0)) + ')']); });
+    } else {
+      groups.forEach(function(g){ rowsTbl.push([g.label, g.members.length, '']); });
+    }
+
+    // 2) Số thành viên mỗi nhóm: chỉ vẽ khi sĩ số các nhóm khác nhau
+    if (mn !== mx) {
+      var box2 = chartBox('Số thành viên mỗi nhóm', 'Sĩ số từng nhóm');
+      var W2 = 460, H2 = 220, l2 = 30, b2 = 28;
+      var xb = d3.scaleBand().domain(groups.map(function(g){ return g.id; })).range([l2, W2 - 6]).paddingInner(0.25);
+      var yb = d3.scaleLinear().domain([0, mx]).nice().range([H2 - b2, 14]);
+      var svg2 = d3.select(box2).append('svg').attr('viewBox', [0, 0, W2, H2]);
+      svg2.append('g').attr('class', 'axis').attr('transform', 'translate(0,' + (H2 - b2) + ')')
+        .call(d3.axisBottom(xb).tickSize(0).tickPadding(8).tickFormat(function(v){ return 'N' + v; }));
+      var bar = svg2.append('g').selectAll('rect').data(groups).join('rect').attr('class', 'mark').attr('rx', 4)
+        .attr('x', function(g){ return xb(g.id); }).attr('width', xb.bandwidth()).attr('fill', function(g){ return g.color; })
+        .attr('y', H2 - b2).attr('height', 0);
+      grow(bar, 'y', function(g){ return yb(g.members.length); });
+      grow(bar, 'height', function(g){ return H2 - b2 - yb(g.members.length); });
+      svg2.append('g').selectAll('text').data(groups).join('text').attr('class', 'vlabel').attr('text-anchor', 'middle')
+        .attr('x', function(g){ return xb(g.id) + xb.bandwidth() / 2; }).attr('y', function(g){ return yb(g.members.length) - 5; })
+        .text(function(g){ return g.members.length; });
+      tipOn(bar, box2, function(g){ return esc(g.label) + ': ' + g.members.length + ' thành viên'; });
+    }
+
+    // bảng thay thế cho biểu đồ
+    $('tbl').innerHTML = '<table><tr><th>Nhóm</th><th>Thành viên</th><th>Thứ tự đăng ký</th></tr>' +
+      rowsTbl.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td><td>' + r[1] + '</td><td>' + esc(r[2]) + '</td></tr>'; }).join('') +
+      '</table>';
   }
 
   // Hiệu ứng công bố: cụm hiện lần lượt, số nhóm bật lên, avatar bay từ tâm ra, đường nối tự vẽ
@@ -364,13 +490,6 @@
           .transition().duration(420).ease(d3.easeBounceOut).attr('transform', 'scale(1)');
       });
     if (!REDUCE && q) ripple(mem.filter(function(d){ return match(d.m); }));
-    Array.prototype.forEach.call(document.querySelectorAll('.card'), function(c){
-      var any = false;
-      Array.prototype.forEach.call(c.querySelectorAll('li'), function(li){
-        var h = !!q && li.dataset.k.indexOf(q) >= 0; li.classList.toggle('hit', h); any = any || h;
-      });
-      c.classList.toggle('dim', !!q && !any);
-    });
   }
 
   CLASSES.forEach(function(c, i){
