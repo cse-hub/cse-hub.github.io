@@ -1,0 +1,262 @@
+{
+  "title": "Bộ mẫu — câu hỏi có biến số (Tin học ứng dụng)",
+  "questions": [
+    {
+      "id": "freq-1",
+      "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+      "topic": "Thống kê tần số",
+      "bloom_name": "Vận dụng",
+      "vars": {
+        "cash": {
+          "min": 20,
+          "max": 45
+        },
+        "bank": {
+          "min": 3,
+          "max": 15
+        },
+        "card": {
+          "min": 8,
+          "max": 25
+        },
+        "wallet": {
+          "min": 10,
+          "max": 30
+        },
+        "n": "cash + bank + card + wallet"
+      },
+      "question": "Một khảo sát có {n} người trả lời: Tiền mặt {cash}, Chuyển khoản {bank}, Thẻ tín dụng {card}, Ví điện tử {wallet}. Tần suất (%) của nhóm 'Chuyển khoản' là bao nhiêu (làm tròn 1 chữ số thập phân)?",
+      "options": [
+        "{= bank/n*100 :1}%",
+        "{= cash/n*100 :1}%",
+        "{= card/n*100 :1}%",
+        "{= wallet/n*100 :1}%"
+      ],
+      "correct_index": 0,
+      "explain": "Tần suất = COUNTIF / tổng = {bank}/{n}."
+    },
+    {
+      "id": "be-1",
+      "chapter": "Chương 2 - Giải các bài toán kinh tế",
+      "topic": "Điểm hòa vốn",
+      "bloom_name": "Vận dụng",
+      "vars": {
+        "F": {
+          "min": 40,
+          "max": 120,
+          "step": 5
+        },
+        "p": {
+          "min": 50,
+          "max": 90,
+          "step": 5
+        },
+        "v": {
+          "min": 20,
+          "max": 45,
+          "step": 5
+        }
+      },
+      "where": "p - v >= 10",
+      "question": "Một sản phẩm có định phí {F} triệu đồng, giá bán {p} nghìn đồng/sp, biến phí {v} nghìn đồng/sp. Sản lượng hòa vốn là bao nhiêu sản phẩm (làm tròn lên)?",
+      "options": [
+        "{= ceil(F*1000/(p-v)) :0}",
+        "{= ceil(F*1000/p) :0}",
+        "{= ceil(F*1000/v) :0}",
+        "{= ceil(F*1000/(p+v)) :0}"
+      ],
+      "correct_index": 0,
+      "explain": "Q hòa vốn = Định phí / (Giá bán − Biến phí đơn vị)."
+    },
+    {
+      "id": "npv-1",
+      "chapter": "Chương 2 - Giải các bài toán kinh tế",
+      "topic": "NPV & IRR",
+      "bloom_name": "Vận dụng",
+      "minutes": 4,
+      "vars": {
+        "I": {
+          "min": 400,
+          "max": 900,
+          "step": 50
+        },
+        "c1": {
+          "min": 150,
+          "max": 350,
+          "step": 10
+        },
+        "c2": {
+          "min": 150,
+          "max": 350,
+          "step": 10
+        },
+        "c3": {
+          "min": 150,
+          "max": 350,
+          "step": 10
+        },
+        "r": {
+          "choose": [
+            0.08,
+            0.1,
+            0.12
+          ]
+        },
+        "rp": "r*100"
+      },
+      "question": "Dự án đầu tư ban đầu {I} triệu đồng, dòng tiền 3 năm lần lượt {c1}, {c2}, {c3} triệu đồng, lãi suất chiết khấu {rp}%/năm. Công thức Excel =NPV(r; C1:C3) − I cho kết quả gần nhất với giá trị nào (triệu đồng)?",
+      "options": [
+        "{= npv(r, c1, c2, c3) - I :1}",
+        "{= c1 + c2 + c3 - I :1}",
+        "{= npv(r, c1, c2, c3) :1}",
+        "{= npv(r, -I, c1, c2, c3) :1}"
+      ],
+      "correct_index": 0,
+      "explain": "NPV của Excel chiết khấu dòng tiền đầu tiên 1 kỳ, nên vốn đầu tư năm 0 phải trừ riêng bên ngoài."
+    },
+    {
+      "id": "mean-1",
+      "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+      "topic": "Thống kê mô tả",
+      "bloom_name": "Vận dụng",
+      "vars": {
+        "a": {
+          "min": 4,
+          "max": 10
+        },
+        "b": {
+          "min": 4,
+          "max": 10
+        },
+        "c": {
+          "min": 4,
+          "max": 10
+        },
+        "d": {
+          "min": 4,
+          "max": 10
+        },
+        "e": {
+          "min": 4,
+          "max": 10
+        }
+      },
+      "question": "Điểm của 5 sinh viên lần lượt là {a}, {b}, {c}, {d}, {e}. Hàm =AVERAGE trả về giá trị nào?",
+      "options": [
+        "{= avg(a,b,c,d,e) :2}",
+        "{= sum(a,b,c,d,e)/4 :2}",
+        "{= (max(a,b,c,d,e)+min(a,b,c,d,e))/2 :2}",
+        "{= sum(a,b,c,d,e) :2}"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "reg-1",
+      "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+      "topic": "Hồi quy tuyến tính",
+      "bloom_name": "Vận dụng",
+      "vars": {
+        "b0": {
+          "min": 5,
+          "max": 30
+        },
+        "b1": {
+          "min": 1.2,
+          "max": 4.8,
+          "step": 0.1
+        },
+        "x": {
+          "min": 10,
+          "max": 60,
+          "step": 5
+        }
+      },
+      "question": "Kết quả hồi quy trong SPSS: hằng số (Constant) B = {b0}, hệ số của X là B = {b1}. Với X = {x}, giá trị dự báo của Y là bao nhiêu?",
+      "options": [
+        "{= b0 + b1*x :1}",
+        "{= b1 + b0*x :1}",
+        "{= b1*x :1}",
+        "{= (b0 + b1)*x :1}"
+      ],
+      "correct_index": 0,
+      "explain": "Ŷ = B0 + B1·X = {b0} + {b1}×{x}."
+    },
+    {
+      "id": "profit-1",
+      "chapter": "Chương 2 - Giải các bài toán kinh tế",
+      "topic": "Chi phí - Doanh thu",
+      "bloom_name": "Vận dụng",
+      "vars": {
+        "q": {
+          "min": 200,
+          "max": 800,
+          "step": 50
+        },
+        "p": {
+          "min": 60,
+          "max": 120,
+          "step": 5
+        },
+        "v": {
+          "min": 25,
+          "max": 55,
+          "step": 5
+        },
+        "F": {
+          "min": 5,
+          "max": 20
+        }
+      },
+      "question": "Bán {q} sản phẩm với giá {p} nghìn đồng, biến phí {v} nghìn đồng/sp, định phí {F} triệu đồng. Lợi nhuận là bao nhiêu (nghìn đồng)?",
+      "options": [
+        "{= q*(p-v) - F*1000 :0}",
+        "{= q*p - F*1000 :0}",
+        "{= q*(p-v) :0}",
+        "{= q*(p+v) - F*1000 :0}"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "chi-1",
+      "chapter": "Chương 3 - Phân tích dữ liệu với SPSS",
+      "topic": "Kiểm định Chi-square",
+      "bloom_name": "Hiểu",
+      "vars": {
+        "sig": {
+          "choose": [
+            0.001,
+            0.012,
+            0.031,
+            0.048,
+            0.067,
+            0.12,
+            0.35
+          ]
+        }
+      },
+      "question": "Kiểm định Chi-square giữa Giới tính và Phương thức thanh toán cho Asymp. Sig = {sig:3}. Với mức ý nghĩa 5%, kết luận nào đúng?",
+      "options": [
+        "Bác bỏ H0: Giới tính và Phương thức thanh toán có liên hệ với nhau",
+        "Chấp nhận H0: chưa đủ cơ sở kết luận hai biến có liên hệ",
+        "Hai biến có tương quan tuyến tính mạnh",
+        "Không kết luận được vì Chi-square chỉ dùng cho biến định lượng"
+      ],
+      "correct_index": "sig < 0.05 ? 0 : 1",
+      "explain": "Sig = {sig:3} so với α = 0.05."
+    },
+    {
+      "id": "static-1",
+      "chapter": "Chương 1 - Trực quan hóa dữ liệu",
+      "topic": "Power Query",
+      "bloom_name": "Ghi nhớ",
+      "question": "Ba giai đoạn chính trong quy trình ETL mà Power Query thực hiện là gì?",
+      "options": [
+        "Extract – Transform – Load",
+        "Input – Process – Output",
+        "Design – Build – Test",
+        "Collect – Clean – Store"
+      ],
+      "answer": "A"
+    }
+  ]
+}
