@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danh sách nhóm: Tin học ứng dụng</title>
+<style>
+  :root{
+    --ink:#12151c; --paper:#f6f4ee; --panel:#ffffff; --line:#dcd7c8;
+    --navy:#1b2a4a; --navy-2:#243a63; --amber:#c8792a; --amber-2:#e0973f;
+    --muted:#6b6f7a; --bad:#b5432f;
+    --mono:'JetBrains Mono','SFMono-Regular',Consolas,monospace;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    background-image:radial-gradient(circle at 1px 1px, rgba(27,42,74,0.07) 1px, transparent 0);
+    background-size:22px 22px;
+    color:var(--ink);
+    font-family:'Inter','Segoe UI',system-ui,sans-serif;
+    min-height:100vh;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:36px 16px 70px;}
+  header{border-bottom:3px solid var(--navy);padding-bottom:14px;margin-bottom:20px;}
+  .crumb{font-size:0.85rem;margin-bottom:10px;}
+  .crumb a{color:var(--muted);text-decoration:none;}
+  .crumb a:hover{color:var(--amber);}
+  h1{font-size:1.9rem;margin:0 0 6px;color:var(--navy);letter-spacing:-0.02em;}
+  header p{color:var(--muted);margin:0;}
+  .bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:10px;}
+  .bar label{font-weight:600;color:var(--navy);}
+  select,input[type=search]{
+    font:inherit;font-size:0.95rem;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);
+  }
+  select:focus,input[type=search]:focus{outline:2px solid var(--amber-2);outline-offset:1px;}
+  input[type=search]{flex:1;min-width:200px;}
+  #status{font-size:0.88rem;color:var(--muted);margin:0 0 14px;min-height:1.2em;}
+  #status.err{color:var(--bad);}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:18px;
+    box-shadow:0 1px 2px rgba(18,21,28,0.04);}
+  #chart{width:100%;position:relative;}
+  #chart svg{display:block;width:100%;height:auto;overflow:visible;}
+  .cluster{cursor:default;}
+  .cluster .halo{fill-opacity:.07;}
+  .cluster .orbit{fill:none;stroke-dasharray:3 5;stroke-opacity:.5;stroke-width:1.4;}
+  .cluster .link{stroke-opacity:.35;stroke-width:1.6;}
+  .hub-num{font-weight:800;fill:#fff;pointer-events:none;}
+  .hub-lbl{font-size:9px;font-weight:700;letter-spacing:.14em;fill:rgba(255,255,255,.85);pointer-events:none;}
+  .mem{cursor:pointer;outline:none;}
+  .mem .face{stroke:#fff;stroke-width:2.2;}
+  .mem .ini{fill:#fff;font-weight:700;pointer-events:none;}
+  .mem .nm{fill:var(--ink);font-size:11px;font-weight:600;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;}
+  .mem:focus .face,.mem:hover .face{stroke:var(--ink);}
+  .mem.dim{opacity:.15;}
+  .cluster.dim{opacity:.35;}
+  .mem.hit .face{stroke:var(--ink);stroke-width:3;}
+  .ripple{fill:none;stroke-width:2.5;pointer-events:none;}
+  .btn{font:inherit;font-size:0.9rem;font-weight:600;padding:8px 14px;border-radius:8px;border:1px solid var(--navy);
+    background:var(--navy);color:#fff;cursor:pointer;}
+  .btn:hover{background:var(--navy-2);}
+  .btn:disabled{opacity:.4;cursor:not-allowed;}
+  #tip{position:absolute;pointer-events:none;background:var(--navy);color:#fff;font-size:0.85rem;padding:6px 10px;
+    border-radius:6px;white-space:nowrap;opacity:0;transition:opacity .1s;transform:translate(-50%,-115%);}
+  #tip .m{font-family:var(--mono);font-size:0.8rem;opacity:.85;}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  @media (max-width:720px){ .cards{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:460px){ .cards{grid-template-columns:1fr;} }
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:4px solid var(--c,var(--navy));}
+  .card h2{font-size:1rem;margin:0 0 8px;color:var(--navy);display:flex;justify-content:space-between;}
+  .card h2 span{font-weight:400;color:var(--muted);font-size:0.85rem;}
+  .card ol{margin:0;padding-left:20px;font-size:0.9rem;line-height:1.55;}
+  .card li .m{font-family:var(--mono);font-size:0.78rem;color:var(--muted);margin-left:6px;}
+  .card li.hit{background:#fff3e0;border-radius:4px;font-weight:600;}
+  .card.dim{opacity:.35;}
+  .expired{text-align:center;padding:42px 20px;background:var(--panel);border:1px dashed var(--line);border-radius:10px;margin-bottom:18px;}
+  .expired .ic{font-size:2.4rem;}
+  .expired h2{color:var(--navy);margin:8px 0 6px;font-size:1.25rem;}
+  .expired p{color:var(--muted);margin:0;}
+  .hidden{display:none !important;}
+  .note{font-size:0.85rem;color:var(--muted);line-height:1.6;border-left:3px solid var(--amber-2);padding:4px 0 4px 14px;margin-top:24px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="crumb"><a href="../">← CSE Hub</a></div>
+    <h1>Danh sách nhóm</h1>
+    <p>Tin học ứng dụng: các nhóm và thành viên</p>
+  </header>
+
+  <div class="bar">
+    <label for="pick">Lớp</label>
+    <select id="pick"></select>
+    <input type="search" id="q" placeholder="Tìm họ tên hoặc 4 số cuối MSSV" autocomplete="off" aria-label="Tìm sinh viên">
+    <button class="btn" id="replay" title="Chạy lại hiệu ứng công bố nhóm">▶ Phát lại</button>
+  </div>
+  <p id="status">Đang tải…</p>
+
+  <div class="expired hidden" id="expired"><div class="ic">⏳</div><h2 id="expTitle">Danh sách nhóm đã hết hạn</h2>
+    <p id="expText">Giảng viên đã ngừng chia sẻ danh sách này. Liên hệ giảng viên nếu cần xem lại.</p></div>
+  <div class="panel" id="chartPanel"><div id="chart" role="img" aria-label="Sơ đồ các nhóm và thành viên"><div id="tip"></div></div></div>
+  <div class="cards" id="cards"></div>
+
+  <div class="note">
+    Dữ liệu đọc trực tiếp từ Google Sheet của lớp mỗi khi mở trang, chỉ hiển thị họ tên và 4 số cuối MSSV.
+    Khi giảng viên ngừng chia sẻ Sheet, trang báo danh sách đã hết hạn.
+    Thêm lớp mới: thêm một dòng vào danh sách <code>CLASSES</code> trong trang (tên file Sheet + mã Sheet).
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+(function(){
+  'use strict';
+  // Mỗi lớp = 1 Google Sheet (chia sẻ "ai có link đều xem được"), tên lớp chính là tên file Sheet.
+  // Khi GV ngừng chia sẻ Sheet, trang tự báo "hết hạn". Tùy chọn until: 'YYYY-MM-DD' để hết hạn theo ngày.
+  var CLASSES = [
+    { name: 'ITS301_2611_1_D07_DS_Nhóm', sheet: '1367f5VGSm9VRG6hic7gpBTSkwVjIVGDu8zbVr2a-ujc', tab: 'DS_Nhóm' }
+  ];
+  var COLORS = ['#2b5fa8','#c8792a','#2f7a4f','#8a3d8f','#b5432f','#1f8a8a','#7a6a1f','#5b4fb5','#a8456b','#3f6f2a',
+                '#245b7a','#9a5a20'];
+
+  var $ = function(id){ return document.getElementById(id); };
+  var groups = [];
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function fold(s){ return String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase(); }
+  function mask(mssv){ var d = String(mssv || '').replace(/\D/g,''); return d ? '****' + d.slice(-4) : ''; }
+  // nhãn dưới avatar: tên đệm + tên (vd "Tường Vi"), tránh trùng khi chỉ lấy 1 chữ
+  function given(name){ var p = String(name).trim().split(/\s+/); return p.slice(-2).join(' '); }
+
+  // CSV có dấu nháy kép (Google gviz)
+  function parseCSV(text){
+    var rows = [], row = [], cell = '', q = false;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text[i];
+      if (q) {
+        if (ch === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; }
+        else cell += ch;
+      } else if (ch === '"') q = true;
+      else if (ch === ',') { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') {
+        if (ch === '\r' && text[i + 1] === '\n') i++;
+        row.push(cell); rows.push(row); row = []; cell = '';
+      } else cell += ch;
+    }
+    if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+    return rows.filter(function(r){ return r.some(function(c){ return c.trim() !== ''; }); });
+  }
+
+  // Chỉ lấy MSSV, Họ tên, Nhóm; các cột khác (email, timestamp…) bỏ qua, không bao giờ hiển thị
+  function toGroups(rows){
+    var head = rows[0].map(function(h){ return fold(h).trim(); });
+    var iM = head.indexOf('mssv'), iN = head.indexOf('ho ten'), iG = head.indexOf('nhom');
+    if (iN < 0 || iG < 0) throw new Error('Sheet cần có cột "Họ tên" và "Nhóm"');
+    var by = {};
+    rows.slice(1).forEach(function(r){
+      var g = String(r[iG] || '').trim(), name = String(r[iN] || '').trim();
+      if (!g || !name) return;
+      (by[g] = by[g] || []).push({ name: name, m: iM >= 0 ? mask(r[iM]) : '' });
+    });
+    return Object.keys(by).sort(function(a, b){
+      var x = parseFloat(a), y = parseFloat(b);
+      return (isNaN(x) || isNaN(y)) ? a.localeCompare(b) : x - y;
+    }).map(function(g, i){ return { id: g, label: 'Nhóm ' + g, color: COLORS[i % COLORS.length], members: by[g] }; });
+  }
+
+  function setView(mode, cls){  // mode: 'ok' | 'expired' | 'offline' | 'error'
+    var off = mode !== 'ok';
+    $('expired').classList.toggle('hidden', !off);
+    $('chartPanel').classList.toggle('hidden', off);
+    $('cards').classList.toggle('hidden', off);
+    $('q').disabled = off; $('replay').disabled = off;
+    if (!off) return;
+    groups = []; render(false);
+    $('status').className = ''; $('status').textContent = '';
+    var t = { expired: ['⏳', 'Danh sách nhóm đã hết hạn',
+                        'Giảng viên đã ngừng chia sẻ danh sách "' + cls.name + '". Liên hệ giảng viên nếu cần xem lại.'],
+              offline: ['📡', 'Không có kết nối mạng', 'Kiểm tra kết nối Internet rồi tải lại trang.'],
+              error: ['⚠️', 'Danh sách chưa đúng mẫu', 'Sheet "' + cls.name + '" cần có cột "Họ tên" và "Nhóm".'] }[mode];
+    document.querySelector('#expired .ic').textContent = t[0];
+    $('expTitle').textContent = t[1]; $('expText').textContent = t[2];
+  }
+
+  function load(cls){
+    if (cls.until && new Date() > new Date(cls.until + 'T23:59:59')) { setView('expired', cls); return Promise.resolve(); }
+    setView('ok', cls);
+    $('status').className = ''; $('status').textContent = 'Đang tải ' + cls.name + '…';
+    var url = 'https://docs.google.com/spreadsheets/d/' + encodeURIComponent(cls.sheet) +
+              '/gviz/tq?tqx=out:csv&sheet=' + encodeURIComponent(cls.tab || '');
+    return fetch(url, { cache: 'no-cache' })
+      // Sheet ngừng chia sẻ: Google trả 401/403/404, trang đăng nhập (HTML) hoặc chặn CORS -> coi là hết hạn
+      .then(function(r){
+        if (!r.ok || !/csv/i.test(r.headers.get('content-type') || '')) throw { expired: true };
+        return r.text();
+      })
+      .then(function(text){
+        if (/^\s*</.test(text)) throw { expired: true };
+        try { groups = toGroups(parseCSV(text)); } catch (e) { throw { badFormat: true }; }
+        var n = groups.reduce(function(s, g){ return s + g.members.length; }, 0);
+        countUp(cls.name, groups.length, n);
+        render(true); search();
+      })
+      .catch(function(e){
+        if (e && e.badFormat) setView('error', cls);
+        else if (navigator.onLine === false) setView('offline', cls);
+        else setView('expired', cls);   // lỗi mạng do chặn CORS/chuyển hướng đăng nhập = Sheet không còn chia sẻ
+      });
+  }
+
+  var REDUCE = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var spinTimer = null, angle = 0, paused = false;
+
+  function initials(name){
+    var p = String(name).trim().split(/\s+/);
+    return (p.length > 1 ? p[p.length - 2][0] : '') + (p[p.length - 1] || '?')[0];
+  }
+
+  function countUp(name, g, n){
+    var el = $('status');
+    if (REDUCE) { el.textContent = name + ': ' + g + ' nhóm, ' + n + ' sinh viên.'; return; }
+    d3.select(el).interrupt().transition().duration(900).ease(d3.easeCubicOut)
+      .tween('text', function(){ var i = d3.interpolateRound(0, n);
+        return function(t){ el.textContent = name + ': ' + g + ' nhóm, ' + i(t) + ' sinh viên.'; }; });
+  }
+
+  // Lưới cụm: mỗi nhóm một cụm tròn, số nhóm ở giữa, avatar thành viên xếp quanh quỹ đạo
+  function render(animate){
+    var box = $('chart'), tip = $('tip');
+    if (spinTimer) { spinTimer.stop(); spinTimer = null; }
+    d3.select(box).select('svg').remove();
+    $('cards').innerHTML = '';
+    if (!groups.length) return;
+
+    var W = Math.max(300, box.clientWidth);
+    // lưới cân đối: số cột = căn bậc hai số nhóm (9 nhóm -> 3 x 3), không vượt số cột vừa màn hình
+    var fit = Math.max(1, Math.floor(W / 200)), cols = Math.min(fit, Math.ceil(Math.sqrt(groups.length)));
+    var cw = W / cols, ch = 236;
+    var rows = Math.ceil(groups.length / cols), H = rows * ch + 6;
+    var R = Math.min(cw, ch) * 0.29, ar = Math.max(14, Math.min(20, R * 0.3)), hubR = R * 0.42;
+
+    var svg = d3.select(box).append('svg').attr('viewBox', [0, 0, W, H]).attr('width', W).attr('height', H);
+    var defs = svg.append('defs');
+    defs.append('filter').attr('id', 'sh').attr('x', '-50%').attr('y', '-50%').attr('width', '200%').attr('height', '200%')
+      .append('feDropShadow').attr('dx', 0).attr('dy', 1.5).attr('stdDeviation', 1.6).attr('flood-opacity', 0.28);
+
+    var data = groups.map(function(g, i){
+      var cx = (i % cols) * cw + cw / 2, cy = Math.floor(i / cols) * ch + ch / 2 + 3, n = g.members.length;
+      return { g: g, i: i, cx: cx, cy: cy, mems: g.members.map(function(m, j){
+        var a = -Math.PI / 2 + j * 2 * Math.PI / n;
+        return { m: m, g: g, j: j, x: R * Math.cos(a), y: R * Math.sin(a) }; }) };
+    });
+
+    var cl = svg.selectAll('g.cluster').data(data).join('g').attr('class', 'cluster')
+      .attr('transform', function(d){ return 'translate(' + d.cx + ',' + d.cy + ')'; });
+    var inner = cl.append('g').attr('class', 'inner');
+    inner.append('circle').attr('class', 'halo').attr('r', R + ar + 8).attr('fill', function(d){ return d.g.color; });
+    inner.append('circle').attr('class', 'orbit').attr('r', R).attr('stroke', function(d){ return d.g.color; });
+    var spin = inner.append('g').attr('class', 'spin');
+    spin.selectAll('line.link').data(function(d){ return d.mems; }).join('line').attr('class', 'link')
+      .attr('x1', 0).attr('y1', 0).attr('x2', function(d){ return d.x; }).attr('y2', function(d){ return d.y; })
+      .attr('stroke', function(d){ return d.g.color; });
+    var hub = inner.append('g').attr('class', 'hub');
+    hub.append('circle').attr('r', hubR).attr('fill', function(d){ return d.g.color; }).attr('filter', 'url(#sh)');
+    hub.append('text').attr('class', 'hub-lbl').attr('text-anchor', 'middle').attr('y', -hubR * 0.38).text('NHÓM');
+    hub.append('text').attr('class', 'hub-num').attr('text-anchor', 'middle').attr('dy', '0.55em')
+      .attr('font-size', Math.round(hubR * 0.95)).text(function(d){ return d.g.id; });
+
+    var mem = spin.selectAll('g.mem').data(function(d){ return d.mems; }).join('g').attr('class', 'mem')
+      .attr('tabindex', 0).attr('role', 'img')
+      .attr('aria-label', function(d){ return d.m.name + ', ' + d.g.label; })
+      .attr('transform', function(d){ return 'translate(' + d.x + ',' + d.y + ')'; });
+    var up = mem.append('g').attr('class', 'up');
+    up.append('circle').attr('class', 'face').attr('r', ar).attr('fill', function(d){ return d.g.color; }).attr('filter', 'url(#sh)');
+    up.append('text').attr('class', 'ini').attr('text-anchor', 'middle').attr('dy', '0.36em')
+      .attr('font-size', Math.round(ar * 0.72)).text(function(d){ return initials(d.m.name); });
+    up.append('text').attr('class', 'nm').attr('text-anchor', 'middle').attr('y', ar + 13).text(function(d){ return given(d.m.name); });
+
+    // hover: cụm phóng nhẹ; avatar hiện tooltip, tạm dừng quay
+    cl.on('mouseenter', function(){ if (!REDUCE) d3.select(this).select('.inner').transition().duration(250).attr('transform', 'scale(1.06)'); })
+      .on('mouseleave', function(){ if (!REDUCE) d3.select(this).select('.inner').transition().duration(300).attr('transform', null); });
+    function show(ev, d){
+      paused = true; this.classList.add('hov');
+      var b = box.getBoundingClientRect(), r = this.querySelector('.face').getBoundingClientRect();
+      tip.innerHTML = esc(d.m.name) + ' <span class="m">' + esc(d.m.m) + '</span><br><span class="m">' + esc(d.g.label) + '</span>';
+      tip.style.left = (r.left + r.width / 2 - b.left) + 'px';
+      tip.style.top = (r.top - b.top - 4) + 'px';
+      tip.style.opacity = 1;
+      d3.select(this).select('.up').interrupt().transition().duration(180).attr('transform', rotUp(1.25));
+    }
+    function hide(){
+      paused = false; tip.style.opacity = 0; this.classList.remove('hov');
+      d3.select(this).select('.up').interrupt().transition().duration(200).attr('transform', rotUp(1));
+    }
+    mem.on('mouseenter', show).on('focus', show).on('mouseleave', hide).on('blur', hide);
+
+    // quay chậm quanh số nhóm, chữ luôn đứng thẳng
+    function rotUp(k){ return 'rotate(' + (-angle) + ')' + (k && k !== 1 ? ' scale(' + k + ')' : ''); }
+    function applySpin(){
+      spin.attr('transform', 'rotate(' + angle + ')');
+      mem.select('.up').filter(function(){ return !d3.active(this); })
+        .attr('transform', function(){ return rotUp(this.parentNode.classList.contains('hov') ? 1.25 : 1); });
+    }
+    if (!REDUCE) {
+      var last = null;
+      spinTimer = d3.timer(function(el){
+        if (last !== null && !paused && !document.hidden) angle = (angle + (el - last) * 0.004) % 360;
+        last = el; applySpin();
+      });
+    }
+
+    if (animate && !REDUCE) play(); else applySpin();
+
+    $('cards').innerHTML = groups.map(function(g){
+      return '<div class="card" data-g="' + esc(g.id) + '" style="--c:' + g.color + '"><h2>' + esc(g.label) +
+        '<span>' + g.members.length + ' SV</span></h2><ol>' + g.members.map(function(m){
+          return '<li data-k="' + esc(fold(m.name + ' ' + m.m)) + '">' + esc(m.name) + '<span class="m">' + esc(m.m) + '</span></li>';
+        }).join('') + '</ol></div>';
+    }).join('');
+  }
+
+  // Hiệu ứng công bố: cụm hiện lần lượt, số nhóm bật lên, avatar bay từ tâm ra, đường nối tự vẽ
+  function play(){
+    if (REDUCE) return;
+    var svg = d3.select('#chart svg');
+    svg.selectAll('g.cluster').each(function(d){
+      var c = d3.select(this), t0 = d.i * 140;
+      c.select('.halo').attr('opacity', 0).transition().delay(t0).duration(500).attr('opacity', 1);
+      c.select('.orbit').attr('opacity', 0).transition().delay(t0 + 100).duration(500).attr('opacity', 1);
+      c.select('.hub').attr('transform', 'scale(0)').transition().delay(t0).duration(650).ease(d3.easeBackOut.overshoot(2.2))
+        .attr('transform', 'scale(1)');
+      c.selectAll('line.link').each(function(){
+        var len = Math.hypot(+this.getAttribute('x2'), +this.getAttribute('y2'));
+        d3.select(this).attr('stroke-dasharray', len).attr('stroke-dashoffset', len)
+          .transition().delay(t0 + 250).duration(550).ease(d3.easeCubicOut).attr('stroke-dashoffset', 0)
+          .on('end', function(){ d3.select(this).attr('stroke-dasharray', null); });
+      });
+      c.selectAll('g.mem').attr('opacity', 0).attr('transform', 'translate(0,0)')
+        .transition().delay(function(m){ return t0 + 300 + m.j * 80; }).duration(650).ease(d3.easeBackOut.overshoot(1.4))
+        .attr('opacity', 1).attr('transform', function(m){ return 'translate(' + m.x + ',' + m.y + ')'; });
+    });
+  }
+
+  function ripple(sel){
+    sel.each(function(d){
+      var up = d3.select(this).select('.up'), r0 = +d3.select(this).select('.face').attr('r');
+      [0, 450].forEach(function(delay){
+        up.insert('circle', ':first-child').attr('class', 'ripple').attr('r', r0).attr('stroke', d.g.color).attr('opacity', 0.9)
+          .transition().delay(delay).duration(1100).ease(d3.easeCubicOut).attr('r', r0 * 2.8).attr('opacity', 0).remove();
+      });
+    });
+  }
+
+  function search(){
+    var q = fold($('q').value.trim());
+    var match = function(m){ return !!q && fold(m.name + ' ' + m.m).indexOf(q) >= 0; };
+    var mem = d3.selectAll('g.mem');
+    mem.classed('dim', function(d){ return !!q && !match(d.m); }).classed('hit', function(d){ return match(d.m); });
+    d3.selectAll('g.cluster').classed('dim', function(d){ return !!q && !d.mems.some(function(x){ return match(x.m); }); })
+      .each(function(d){
+        if (REDUCE || !q || !d.mems.some(function(x){ return match(x.m); })) return;
+        d3.select(this).select('.hub').interrupt().transition().duration(180).attr('transform', 'translate(0,-6) scale(1.12)')
+          .transition().duration(420).ease(d3.easeBounceOut).attr('transform', 'scale(1)');
+      });
+    if (!REDUCE && q) ripple(mem.filter(function(d){ return match(d.m); }));
+    Array.prototype.forEach.call(document.querySelectorAll('.card'), function(c){
+      var any = false;
+      Array.prototype.forEach.call(c.querySelectorAll('li'), function(li){
+        var h = !!q && li.dataset.k.indexOf(q) >= 0; li.classList.toggle('hit', h); any = any || h;
+      });
+      c.classList.toggle('dim', !!q && !any);
+    });
+  }
+
+  CLASSES.forEach(function(c, i){
+    var o = document.createElement('option'); o.value = String(i); o.textContent = c.name; $('pick').appendChild(o);
+  });
+  var fromHash = CLASSES.findIndex(function(c){ return decodeURIComponent(location.hash.slice(1)) === c.name; });
+  $('pick').value = String(Math.max(0, fromHash));
+  $('pick').onchange = function(){ history.replaceState(null, '', '#' + encodeURIComponent(CLASSES[+this.value].name)); load(CLASSES[+this.value]); };
+  var qt; $('q').oninput = function(){ clearTimeout(qt); qt = setTimeout(search, 220); };
+  $('replay').onclick = function(){ play(); };
+  var t; window.addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(function(){ render(false); search(); }, 150); });
+  if (!window.d3) { $('status').className = 'err'; $('status').textContent = 'Không tải được thư viện D3 (kiểm tra kết nối mạng).'; return; }
+  load(CLASSES[+$('pick').value]);
+})();
+</script>
+</body>
+</html>
