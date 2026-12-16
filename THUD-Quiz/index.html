@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THUD Quiz: Tin học ứng dụng</title>
+<style>
+  :root{
+    --ink:#12151c;
+    --paper:#f6f4ee;
+    --panel:#ffffff;
+    --line:#dcd7c8;
+    --navy:#1b2a4a;
+    --navy-2:#243a63;
+    --amber:#c8792a;
+    --amber-2:#e0973f;
+    --good:#2f7a4f;
+    --bad:#b5432f;
+    --muted:#6b6f7a;
+    --mono:'JetBrains Mono','SFMono-Regular',Consolas,monospace;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    background-image:radial-gradient(circle at 1px 1px, rgba(27,42,74,0.07) 1px, transparent 0);
+    background-size:22px 22px;
+    color:var(--ink);
+    font-family:'Inter','Segoe UI',system-ui,sans-serif;
+    min-height:100vh;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:40px 16px 70px;}
+  header{border-bottom:3px solid var(--navy);padding-bottom:14px;margin-bottom:24px;}
+  .crumb{font-size:0.85rem;margin-bottom:10px;}
+  .crumb a{color:var(--muted);text-decoration:none;}
+  .crumb a:hover{color:var(--amber);}
+  h1{font-size:1.9rem;margin:0 0 6px;color:var(--navy);letter-spacing:-0.02em;}
+  header p{color:var(--muted);margin:0;}
+  .picker{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap;}
+  .picker label{font-weight:600;color:var(--navy);}
+  select,input[type=text]{
+    font:inherit;font-size:1rem;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);
+  }
+  select:focus,input[type=text]:focus{outline:2px solid var(--amber-2);outline-offset:1px;}
+  .panel{
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:20px 22px;margin-bottom:18px;box-shadow:0 1px 2px rgba(18,21,28,0.04);
+  }
+  .tag{
+    display:inline-block;font-family:var(--mono);font-size:0.75rem;font-weight:600;color:var(--navy-2);
+    background:rgba(27,42,74,0.08);padding:2px 8px;border-radius:4px;margin-bottom:8px;letter-spacing:0.04em;
+  }
+  .panel h2{font-size:1.15rem;margin:0 0 4px;}
+  .meta{color:var(--muted);font-size:0.9rem;margin:0 0 12px;}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+  .btn{
+    display:inline-block;text-decoration:none;font:inherit;font-size:0.92rem;font-weight:600;cursor:pointer;
+    padding:9px 16px;border-radius:8px;border:1px solid var(--navy);
+  }
+  .btn.primary{background:var(--navy);color:#fff;}
+  .btn.primary:hover{background:var(--navy-2);}
+  .btn.ghost{background:transparent;color:var(--navy);}
+  .btn.ghost:hover{border-color:var(--amber-2);color:var(--amber);}
+  .note{
+    font-size:0.88rem;color:var(--muted);line-height:1.6;border-left:3px solid var(--amber-2);
+    padding:4px 0 4px 14px;margin-top:26px;
+  }
+  .note code{font-family:var(--mono);font-size:0.85em;background:rgba(27,42,74,0.06);padding:1px 5px;border-radius:3px;}
+  .err{color:var(--bad);font-size:0.9rem;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="crumb"><a href="../">← CSE Hub</a></div>
+    <h1>THUD Quiz</h1>
+    <p>Quiz trên lớp: Tin học ứng dụng</p>
+  </header>
+
+  <div class="picker">
+    <label for="pick">Chọn buổi</label>
+    <select id="pick"></select>
+  </div>
+
+  <div class="panel" id="info"><p class="meta">Đang tải…</p></div>
+
+  <div class="note">
+    Mỗi câu có <b>biến số</b>: mỗi mã phiên 6 ký tự sinh ra một bộ số mới (cùng mã ra cùng số, đổi mã ra đề khác);
+    thứ tự câu cũng theo mã phiên. Ở màn hình mã phiên (trước khi bấm <b>Bắt đầu</b>) có nút
+    <b>Tải answer sheet</b>: file Excel có cột STT, Chọn đáp án (A/B/C/D) và Công thức tính ra (sinh viên tự lập công thức Excel); tên sheet = mã phiên.
+    Bộ câu hỏi được mã hóa: khi trình chiếu, giảng viên nhập mã PIN (<code>HUB@</code> + 6 số) để mở.
+    Thêm buổi mới: đặt file <code>quiz_Bx.enc.json</code> vào thư mục này và thêm một dòng vào danh sách
+    <code>QUIZZES</code> trong trang.
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  // Danh sách các bộ quiz theo buổi: thêm buổi mới chỉ cần thêm một dòng.
+  var QUIZZES = [
+    { id: 'B5', label: 'Buổi 5', file: 'quiz_B5.enc.json', questions: 5, minutes: 5 }
+  ];
+  var MAX_Q = 10; // trang trình chiếu cho chọn tối đa 10 câu/phiên
+  var DEF_Q = 5, DEF_M = 5; // mặc định: 5 câu/phiên, 5 phút/câu
+
+  var $ = function(id){ return document.getElementById(id); };
+  var current = null; // { quiz, data, count }
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+
+  function renderInfo(){
+    var q = current.quiz, data = current.data;
+    var play = '../quiz/#' + new URLSearchParams({
+      src: '../THUD-Quiz/' + q.file, n: String(current.count), m: String(q.minutes || DEF_M), vars: '1'
+    }).toString();
+    $('info').innerHTML =
+      '<span class="tag">' + esc(q.id) + '</span>' +
+      '<h2>' + esc(data.title || q.file) + '</h2>' +
+      '<p class="meta">' + current.count + ' câu/phiên · ' + (q.minutes || DEF_M) + ' phút/câu' +
+        (current.locked ? ' · 🔒 cần mã PIN của giảng viên khi trình chiếu' : '') + '</p>' +
+      '<div class="actions">' +
+        '<a class="btn primary" href="' + esc(play) + '">▶ Trình chiếu</a>' +
+      '</div>';
+  }
+
+  function select(idx){
+    var q = QUIZZES[idx];
+    current = null;
+    $('info').innerHTML = '<p class="meta">Đang tải ' + esc(q.file) + '…</p>';
+    fetch(q.file, { cache: 'no-cache' })
+      .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function(data){
+        var locked = data && data.format === 'cse-hub-enc-v1';
+        var total = locked ? (data.count || 0) : (Array.isArray(data) ? data : (data.questions || [])).length;
+        current = { quiz: q, data: data, count: Math.min(total, q.questions || DEF_Q, MAX_Q), locked: locked };
+        renderInfo();
+      })
+      .catch(function(e){ $('info').innerHTML = '<p class="err">Không tải được ' + esc(q.file) + ': ' + esc(e.message) + '</p>'; });
+  }
+
+  QUIZZES.forEach(function(q, i){
+    var o = document.createElement('option');
+    o.value = String(i); o.textContent = q.label + ': ' + q.file.replace(/(\.enc)?\.json$/, '');
+    $('pick').appendChild(o);
+  });
+  $('pick').onchange = function(){ select(+this.value); };
+
+  select(0);
+})();
+</script>
+</body>
+</html>
