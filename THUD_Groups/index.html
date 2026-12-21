@@ -122,7 +122,7 @@
   <div class="note">
     Dữ liệu đọc trực tiếp từ Google Sheet của lớp mỗi khi mở trang, chỉ hiển thị họ tên và 4 số cuối MSSV.
     Khi giảng viên ngừng chia sẻ Sheet, trang báo danh sách đã hết hạn. Thứ tự đăng ký chỉ hiển thị thời gian tương đối.
-    Thêm lớp mới: thêm một dòng vào danh sách <code>CLASSES</code> trong trang (tên file Sheet + mã Sheet).
+    Thêm lớp mới: thêm một dòng (tên lớp + link Google Sheet) vào tệp <code>classes.json</code>, không cần sửa trang này.
   </div>
 </div>
 
@@ -130,11 +130,11 @@
 <script>
 (function(){
   'use strict';
-  // Mỗi lớp = 1 Google Sheet (chia sẻ "ai có link đều xem được"), tên lớp chính là tên file Sheet.
-  // Khi GV ngừng chia sẻ Sheet, trang tự báo "hết hạn". Tùy chọn until: 'YYYY-MM-DD' để hết hạn theo ngày.
-  var CLASSES = [
-    { name: 'ITS301_2611_1_D07_DS_Nhóm', sheet: '1367f5VGSm9VRG6hic7gpBTSkwVjIVGDu8zbVr2a-ujc', tab: 'DS_Nhóm' }
-  ];
+  // Danh sách lớp nằm ở classes.json: mỗi lớp { "name": tên lớp, "link": link chia sẻ Google Sheet }.
+  // Tùy chọn "tab" (tên trang tính, mặc định trang đầu) và "until": "YYYY-MM-DD" để hết hạn theo ngày.
+  // Khi GV ngừng chia sẻ Sheet, trang tự báo "hết hạn".
+  var CLASSES = [];
+  function sheetId(c){ return c.sheet || ((c.link || '').match(/\/d\/([\w-]+)/) || [])[1] || ''; }
   // Bảng màu phân loại đã kiểm định (8 màu chuẩn + tím cho nhóm 9); nhóm thứ 10+ dùng màu trung tính,
   // vẫn phân biệt bằng số nhóm in trên cụm.
   var COLORS = ['#257de0','#f47230','#00b894','#f2a600','#ee7fac','#008a17','#6a4ce2','#ec4647','#9b4dca'];
@@ -222,8 +222,8 @@
     if (cls.until && new Date() > new Date(cls.until + 'T23:59:59')) { setView('expired', cls); return Promise.resolve(); }
     setView('ok', cls);
     $('status').className = ''; $('status').textContent = 'Đang tải ' + cls.name + '…';
-    var url = 'https://docs.google.com/spreadsheets/d/' + encodeURIComponent(cls.sheet) +
-              '/gviz/tq?tqx=out:csv&sheet=' + encodeURIComponent(cls.tab || '');
+    var url = 'https://docs.google.com/spreadsheets/d/' + encodeURIComponent(sheetId(cls)) +
+              '/gviz/tq?tqx=out:csv' + (cls.tab ? '&sheet=' + encodeURIComponent(cls.tab) : '');
     return fetch(url, { cache: 'no-cache' })
       // Sheet ngừng chia sẻ: Google trả 401/403/404, trang đăng nhập (HTML) hoặc chặn CORS -> coi là hết hạn
       .then(function(r){
@@ -420,26 +420,6 @@
       groups.forEach(function(g){ rowsTbl.push([g.label, g.members.length, '']); });
     }
 
-    // 2) Số thành viên mỗi nhóm: chỉ vẽ khi sĩ số các nhóm khác nhau
-    if (mn !== mx) {
-      var box2 = chartBox('Số thành viên mỗi nhóm', 'Sĩ số từng nhóm');
-      var W2 = 460, H2 = 220, l2 = 30, b2 = 28;
-      var xb = d3.scaleBand().domain(groups.map(function(g){ return g.id; })).range([l2, W2 - 6]).paddingInner(0.25);
-      var yb = d3.scaleLinear().domain([0, mx]).nice().range([H2 - b2, 14]);
-      var svg2 = d3.select(box2).append('svg').attr('viewBox', [0, 0, W2, H2]);
-      svg2.append('g').attr('class', 'axis').attr('transform', 'translate(0,' + (H2 - b2) + ')')
-        .call(d3.axisBottom(xb).tickSize(0).tickPadding(8).tickFormat(function(v){ return 'N' + v; }));
-      var bar = svg2.append('g').selectAll('rect').data(groups).join('rect').attr('class', 'mark').attr('rx', 4)
-        .attr('x', function(g){ return xb(g.id); }).attr('width', xb.bandwidth()).attr('fill', function(g){ return g.color; })
-        .attr('y', H2 - b2).attr('height', 0);
-      grow(bar, 'y', function(g){ return yb(g.members.length); });
-      grow(bar, 'height', function(g){ return H2 - b2 - yb(g.members.length); });
-      svg2.append('g').selectAll('text').data(groups).join('text').attr('class', 'vlabel').attr('text-anchor', 'middle')
-        .attr('x', function(g){ return xb(g.id) + xb.bandwidth() / 2; }).attr('y', function(g){ return yb(g.members.length) - 5; })
-        .text(function(g){ return g.members.length; });
-      tipOn(bar, box2, function(g){ return esc(g.label) + ': ' + g.members.length + ' thành viên'; });
-    }
-
     // bảng thay thế cho biểu đồ
     $('tbl').innerHTML = '<table><tr><th>Nhóm</th><th>Thành viên</th><th>Thứ tự đăng ký</th></tr>' +
       rowsTbl.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td><td>' + r[1] + '</td><td>' + esc(r[2]) + '</td></tr>'; }).join('') +
@@ -492,17 +472,23 @@
     if (!REDUCE && q) ripple(mem.filter(function(d){ return match(d.m); }));
   }
 
+  function start(){
   CLASSES.forEach(function(c, i){
     var o = document.createElement('option'); o.value = String(i); o.textContent = c.name; $('pick').appendChild(o);
   });
   var fromHash = CLASSES.findIndex(function(c){ return decodeURIComponent(location.hash.slice(1)) === c.name; });
   $('pick').value = String(Math.max(0, fromHash));
+  load(CLASSES[+$('pick').value]);
+  }
   $('pick').onchange = function(){ history.replaceState(null, '', '#' + encodeURIComponent(CLASSES[+this.value].name)); load(CLASSES[+this.value]); };
   var qt; $('q').oninput = function(){ clearTimeout(qt); qt = setTimeout(search, 220); };
   $('replay').onclick = function(){ play(); };
   var t; window.addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(function(){ render(false); search(); }, 150); });
   if (!window.d3) { $('status').className = 'err'; $('status').textContent = 'Không tải được thư viện D3 (kiểm tra kết nối mạng).'; return; }
-  load(CLASSES[+$('pick').value]);
+  fetch('classes.json', { cache: 'no-cache' })
+    .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(list){ CLASSES = list.filter(function(c){ return c && c.name && sheetId(c); }); start(); })
+    .catch(function(){ $('status').className = 'err'; $('status').textContent = 'Không đọc được danh sách lớp (classes.json).'; });
 })();
 </script>
 </body>
