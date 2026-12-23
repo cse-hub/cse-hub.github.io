@@ -81,3 +81,19 @@ Biểu thức không được chứa dấu nháy hay ngoặc vuông.
 Khi tải file, trang chạy thử tất cả câu có biến và báo lỗi (nếu có) ngay ở màn hình cài đặt.
 
 Xem ví dụ đầy đủ: [`sample-bank.json`](sample-bank.json).
+
+## Trường bổ sung (tùy chọn)
+
+Cấp bộ câu hỏi:
+
+| Trường | Ý nghĩa |
+|---|---|
+| `draw` | `{"chủ đề": số câu, ...}`: mỗi phiên lấy đúng số câu của từng chủ đề, theo thứ tự khai báo (lấy cả câu không có biến số) |
+| `hint_after` | Số giây trước khi hiện gợi ý (mặc định 60). Giá trị nhỏ hơn 1 là tỷ lệ thời gian câu |
+
+Cấp câu hỏi:
+
+| Trường | Ý nghĩa |
+|---|---|
+| `hints` | Gợi ý công thức, hiện sau `hint_after` giây (phím H để hiện ngay). Để `""` thì câu không có gợi ý. `{R}` = vùng dữ liệu của câu trong sheet DuLieu, `{R3}` = ô quan sát thứ 3 |
+| `data` | `{"label": "...", "vars": ["x1", ...]}`: giá trị các biến được ghi vào sheet DuLieu của answer sheet, mỗi câu một cột |
