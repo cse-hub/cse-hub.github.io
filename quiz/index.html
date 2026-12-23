@@ -92,6 +92,12 @@
     overflow:auto;box-shadow:0 6px 0 rgba(27,42,74,.08);
   }
   .question .v{color:var(--amber);font-weight:800;}
+  .hint{flex:0 0 auto;align-self:flex-start;display:flex;align-items:center;gap:.8vw;padding:1vh 1.4vw;border-radius:99px;
+    font-size:2.6vh;font-weight:700;color:var(--ink);background:var(--panel);border:2px dashed var(--line);}
+  .hint.wait{opacity:.6;}
+  .hint.show{border-style:solid;border-color:var(--amber);background:#fff7e6;animation:hintPop .5s cubic-bezier(.2,1.4,.4,1) both;}
+  .hint code{font-family:ui-monospace,Consolas,monospace;font-size:2.9vh;color:var(--ink);}
+  @keyframes hintPop{0%{transform:scale(.85);opacity:0}100%{transform:scale(1);opacity:1}}
   .options{flex:1 1 auto;display:grid;grid-template-columns:1fr 1fr;gap:2vh 1.6vw;min-height:0;}
   .opt{
     display:flex;align-items:center;gap:1.4vw;background:var(--panel);border:2px solid var(--line);
@@ -282,6 +288,7 @@
   </div>
   <div class="bar" id="bar"><div id="barFill"></div></div>
   <div class="question" id="qtext"></div>
+  <div class="hint hidden" id="hint"></div>
   <div class="options" id="opts"></div>
   <div class="bottombar">
     <button id="prevBtn">←</button>
@@ -290,7 +297,7 @@
     <button class="main" id="mainBtn">Hiện đáp án</button>
     <button id="nextBtn">→</button>
     <span class="spacer"></span>
-    <span class="keys"><kbd>Space</kbd> đáp án/câu sau · <kbd>←</kbd><kbd>→</kbd> chuyển · <kbd>P</kbd> dừng · <kbd>T</kbd> +30s · <kbd>+</kbd><kbd>−</kbd> chữ · <kbd>F</kbd> toàn màn hình · <kbd>Esc</kbd> thoát</span>
+    <span class="keys"><kbd>Space</kbd> đáp án/câu sau · <kbd>←</kbd><kbd>→</kbd> chuyển · <kbd>P</kbd> dừng · <kbd>T</kbd> +30s · <kbd>H</kbd> gợi ý · <kbd>+</kbd><kbd>−</kbd> chữ · <kbd>F</kbd> toàn màn hình · <kbd>Esc</kbd> thoát</span>
     <button id="fsBtn">⛶</button>
     <button id="exitBtn">✕</button>
   </div>
@@ -317,7 +324,7 @@ var CODE_CHARS='ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // no I/L/O/0/1: easy to read 
 var DEFAULT_SRC='sample-bank.json';
 var $=function(id){return document.getElementById(id);};
 
-var ALL=[], CHAPTERS=[], BLOOMS=[], SRC='', BANK_TITLE='';
+var ALL=[], CHAPTERS=[], BLOOMS=[], SRC='', BANK_TITLE='', BANK_DRAW=null, BANK_HINT=60;
 var sel={chapters:new Set(), topics:new Set(), blooms:new Set()};
 var run={quiz:[], idx:0, revealed:false, left:0, total:0, paused:false, handle:null, scale:1};
 
@@ -339,7 +346,15 @@ var HELPERS={
   avg:function(){return HELPERS.sum.apply(null,arguments)/arguments.length;},
   // Excel-style NPV: first cash flow is discounted one period
   npv:function(r){var s=0;for(var i=1;i<arguments.length;i++)s+=arguments[i]/Math.pow(1+r,i);return s;},
-  pmt:function(r,n,pv){return r===0?-pv/n:-pv*r/(1-Math.pow(1+r,-n));}
+  pmt:function(r,n,pv){return r===0?-pv/n:-pv*r/(1-Math.pow(1+r,-n));},
+  // thống kê mô tả giống Excel: MEDIAN, STDEV.S, STDEV.P, QUARTILE.INC(k = 0..4)
+  median:function(){var s=HELPERS._sorted(arguments),n=s.length;return n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2;},
+  stdev:function(){return Math.sqrt(HELPERS._ss(arguments)/(arguments.length-1));},
+  stdevp:function(){return Math.sqrt(HELPERS._ss(arguments)/arguments.length);},
+  quartile:function(k){var s=HELPERS._sorted(Array.prototype.slice.call(arguments,1)),p=(s.length-1)*k/4,lo=Math.floor(p);
+    return lo+1<s.length?s[lo]+(s[lo+1]-s[lo])*(p-lo):s[lo];},
+  _sorted:function(a){return Array.prototype.slice.call(a).sort(function(x,y){return x-y;});},
+  _ss:function(a){var m=0,i,ss=0;for(i=0;i<a.length;i++)m+=a[i];m=m/a.length;for(i=0;i<a.length;i++)ss+=(a[i]-m)*(a[i]-m);return ss;}
 };
 var own=function(o,k){ return Object.prototype.hasOwnProperty.call(o,k); };
 var SAFE_NAME=/^[A-Za-z_]\w*$/;
@@ -409,6 +424,17 @@ function instantiate(q,sessionCode){
   return out;
 }
 
+// Chọn câu cho phiên. Bộ có "draw": {"chủ đề": số câu, ...} thì lấy đúng số câu mỗi chủ đề, theo thứ tự khai báo;
+// không có thì xáo cả danh sách và lấy n câu đầu.
+function drawQuestions(list,c,n,draw){
+  if(!draw) return shuffle(list,rngFor(c+'|pick')).slice(0,n);
+  var out=[];
+  Object.keys(draw).forEach(function(t){
+    out=out.concat(shuffle(list.filter(function(q){return q.topic===t;}),rngFor(c+'|pick|'+t)).slice(0,+draw[t]));
+  });
+  return out;
+}
+
 /* ---------------- loading ---------------- */
 function toRaw(url){
   url=(url||'').trim(); if(!url) return DEFAULT_SRC;
@@ -433,7 +459,8 @@ function normalize(data){
     if(!(c&&c.expr) && (typeof c!=='number'||c<0||c>=options.length)) return;
     out.push({id:r.id!=null?r.id:i+1, chapter:r.chapter||'Chung', topic:r.topic||'Chung', bloom_name:r.bloom_name||r.level||'Chung',
               question:String(question), options:options.map(String), correct_index:c,
-              vars:r.vars||null, where:r.where||null, minutes:r.minutes||null, shuffle:r.shuffle, explain:r.explain||null});
+              vars:r.vars||null, where:r.where||null, minutes:r.minutes||null, shuffle:r.shuffle, explain:r.explain||null,
+              data:r.data||null, hint:(typeof r.hints==='string'&&r.hints.trim())?r.hints.trim():null});
   });
   if(!out.length) throw new Error('Không có câu hỏi hợp lệ');
   return out;
@@ -480,7 +507,8 @@ function loadBank(input){
   return fetch(url,{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
   .then(function(data){ return (data&&data.format==='cse-hub-enc-v1') ? unlockBank(data) : data; })
   .then(function(data){
-    ALL=normalize(data); BANK_TITLE=(data&&data.title)||'';
+    ALL=normalize(data); BANK_TITLE=(data&&data.title)||''; BANK_DRAW=(data&&data.draw&&typeof data.draw==='object')?data.draw:null;
+    BANK_HINT=(data&&+data.hint_after>0)?+data.hint_after:60;
     // validate templates early so the teacher sees errors before class
     var bad=[]; ALL.forEach(function(q){ if(q.vars){ try{ instantiate(q,'CHECK1'); }catch(e){ bad.push('#'+q.id+': '+e.message); } } });
     CHAPTERS=Array.from(new Set(ALL.map(function(q){return q.chapter;}))).sort();
@@ -527,7 +555,7 @@ function updateStat(){
 }
 function buildQuiz(){
   var c=code();
-  var picked=shuffle(pool(),rngFor(c+'|pick')).slice(0,+$('numQ').value);
+  var picked=BANK_DRAW ? drawQuestions(ALL,c,0,BANK_DRAW) : drawQuestions(pool(),c,+$('numQ').value,null);
   return picked.map(function(q){return instantiate(q,c);});
 }
 
@@ -638,6 +666,14 @@ function buildAnswerSheet(XLSX,meta){
   ws['!cols']=[{wch:6},{wch:22},{wch:34},{wch:3},{wch:12},{wch:40}];
   var wb=XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb,ws,meta.code);
+  // dữ liệu của các câu cần tính toán (câu có trường "data"): mỗi câu một cột, dòng 1 = "Câu k: nhãn"
+  var data=(meta.data||[]).filter(function(d){return d&&d.values&&d.values.length;});
+  if(data.length){
+    var h=Math.max.apply(null,data.map(function(d){return d.values.length;})), aoa=[data.map(function(d){return 'Câu '+d.stt+': '+d.label;})];
+    for(var j=0;j<h;j++) aoa.push(data.map(function(d){return j<d.values.length?d.values[j]:null;}));
+    var wd=XLSX.utils.aoa_to_sheet(aoa); wd['!cols']=data.map(function(){return {wch:26};});
+    XLSX.utils.book_append_sheet(wb,wd,'DuLieu');
+  }
   return wb;
 }
 /*SHEET-END*/
@@ -645,7 +681,9 @@ $('sheetBtn').onclick=function(){
   var c=code(), n=run.quiz.length, name=bankName()+'_'+c+'.xlsx';
   $('sheetMsg').textContent='Đang tạo file…';
   loadXLSX().then(function(X){
-    X.writeFile(buildAnswerSheet(X,{code:c,count:n,bank:bankName(),title:BANK_TITLE}),name);
+    var data=run.quiz.map(function(it,i){ var d=it.src.data; return d&&it.vars ? {stt:i+1,label:d.label||'Dữ liệu',
+      values:(d.vars||[]).map(function(v){return it.vars[v];})} : null; });
+    X.writeFile(buildAnswerSheet(X,{code:c,count:n,bank:bankName(),title:BANK_TITLE,data:data}),name);
     $('sheetMsg').textContent='✓ Đã tải '+name+' (sheet "'+c+'", '+n+' câu)';
   }).catch(function(e){ $('sheetMsg').textContent='⚠️ Lỗi: '+e.message; });
 };
@@ -668,12 +706,13 @@ function renderQ(){
     return '<div class="opt" data-oi="'+oi+'"><span class="letter">'+LETTERS[pos]+'</span><span>'+esc(it.options[oi])+'</span></div>';
   }).join('');
   $('mainBtn').textContent='Hiện đáp án';
+  setupHint(it);
   var st=$('stage'); st.classList.remove('enter'); void st.offsetWidth; st.classList.add('enter');
   fitText(); sfx('whoosh'); startTimer(q.minutes);
 }
 function reveal(){
   if(run.revealed) return;
-  run.revealed=true; stopTimer();
+  run.revealed=true; stopTimer(); showHint();
   var c=run.quiz[run.idx].correct, target=null;
   Array.prototype.forEach.call($('opts').children,function(el){
     if(+el.dataset.oi===c){ el.classList.add('correct'); target=el; } else el.classList.add('dim');
@@ -686,11 +725,36 @@ function next(){ if(run.idx<run.quiz.length-1){ run.idx++; renderQ(); } else fin
 function prev(){ if(run.idx>0){ run.idx--; renderQ(); } }
 function primary(){ run.revealed?next():reveal(); }
 
+/* ---------------- hint ---------------- */
+// Câu có "hints" (vd "=STDEV.S({R})"): {R} = vùng dữ liệu của câu trong sheet DuLieu, {R3} = ô quan sát thứ 3.
+function hintText(it){
+  var q=it.src, h=q.hint; if(!h) return '';
+  if(q.data&&it.vars){
+    var col=0;
+    for(var i=0;i<run.quiz.length&&run.quiz[i]!==it;i++){ var d=run.quiz[i].src.data; if(d&&run.quiz[i].vars) col++; }
+    var L=String.fromCharCode(65+col), n=(q.data.vars||[]).length;
+    h=h.split('{R3}').join('DuLieu!'+L+'4').split('{R}').join('DuLieu!'+L+'2:'+L+(n+1));
+  }
+  return it.vars?fill(h,it.vars).replace(/[\u0001\u0002]/g,''):h;
+}
+function setupHint(it){
+  run.hint=hintText(it); run.hintShown=false;
+  var el=$('hint'); el.className='hint'+(run.hint?' wait':' hidden'); el.innerHTML=run.hint?'💡 Gợi ý công thức (phím H)':'';
+}
+function showHint(){
+  if(!run.hint||run.hintShown) return;
+  run.hintShown=true; var el=$('hint');
+  el.className='hint show'; el.innerHTML='💡 Gợi ý: <code>'+esc(run.hint)+'</code>';
+  if(!run.revealed) sfx('whoosh');
+}
+
 /* ---------------- timer ---------------- */
 function startTimer(perQ){
   stopTimer();
   var m=perQ!=null?+perQ:+$('minQ').value;
-  run.total=Math.round(m*60); run.left=run.total; run.paused=false;
+  run.total=Math.round(m*60); run.left=run.total; run.paused=false; run.elapsed=0;
+  // câu có "hints" (khác rỗng): gợi ý hiện sau hint_after giây (mặc định 60 = 1 phút); < 1 là tỷ lệ thời gian câu
+  run.hintAt=run.hint&&run.total>0 ? Math.round(BANK_HINT<1 ? run.total*BANK_HINT : BANK_HINT) : null;
   var on=run.total>0;
   ['timer','bar','pauseBtn','plusBtn'].forEach(function(id){ $(id).classList.toggle('hidden',!on); });
   $('pauseBtn').textContent='⏸';
@@ -698,7 +762,7 @@ function startTimer(perQ){
   paint();
   run.handle=setInterval(function(){
     if(run.paused) return;
-    run.left--; paint();
+    run.left--; run.elapsed++; paint();
     if(run.left>0 && run.left<=5) sfx('tick');
     if(run.left<=0){ stopTimer(); timesUp(); }
   },1000);
@@ -706,6 +770,10 @@ function startTimer(perQ){
 function stopTimer(){ if(run.handle){ clearInterval(run.handle); run.handle=null; } }
 function paint(){
   var t=Math.max(0,run.left), warn=t<=10;
+  if(run.hint&&!run.hintShown&&run.hintAt!=null){
+    var w=run.hintAt-run.elapsed;
+    if(w<=0) showHint(); else $('hint').innerHTML='💡 Gợi ý công thức sau '+Math.floor(w/60)+':'+String(w%60).padStart(2,'0');
+  }
   $('timer').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
   $('timer').classList.toggle('warn',warn&&!run.paused); $('timer').classList.toggle('paused',run.paused);
   $('bar').classList.toggle('warn',warn);
@@ -724,7 +792,7 @@ function addTime(){
   if(!run.handle){ startTimerKeep(); } paint();
 }
 function startTimerKeep(){ // resume after time ran out
-  run.handle=setInterval(function(){ if(run.paused) return; run.left--; paint(); if(run.left>0&&run.left<=5) sfx('tick'); if(run.left<=0){ stopTimer(); timesUp(); } },1000);
+  run.handle=setInterval(function(){ if(run.paused) return; run.left--; run.elapsed++; paint(); if(run.left>0&&run.left<=5) sfx('tick'); if(run.left<=0){ stopTimer(); timesUp(); } },1000);
 }
 
 /* ---------------- sound (WebAudio, no files) ---------------- */
@@ -810,6 +878,7 @@ document.addEventListener('keydown',function(e){
   else if(k==='p'||k==='P') togglePause();
   else if(k==='t'||k==='T') addTime();
   else if(k==='r'||k==='R') reveal();
+  else if(k==='h'||k==='H') showHint();
   else if(k==='f'||k==='F') document.fullscreenElement?exitFS():goFS();
   else if(k==='+'||k==='='){ run.scale=Math.min(1.6,run.scale+0.1); fitText(); }
   else if(k==='-'||k==='_'){ run.scale=Math.max(0.6,run.scale-0.1); fitText(); }
