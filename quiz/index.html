@@ -424,14 +424,30 @@ function instantiate(q,sessionCode){
   return out;
 }
 
-// Chọn câu cho phiên. Bộ có "draw": {"chủ đề": số câu, ...} thì lấy đúng số câu mỗi chủ đề, theo thứ tự khai báo;
-// không có thì xáo cả danh sách và lấy n câu đầu.
+// Chọn câu cho phiên. Bộ có "draw": {"chủ đề": số câu, ...} thì giữ tỷ lệ giữa các chủ đề, theo thứ tự khai báo:
+// chọn đúng tổng số câu của draw thì lấy y như draw; chọn số câu khác thì chia lại theo tỷ lệ (vd 1+3+1 -> 10 câu = 2+6+2).
+// Không có draw thì xáo cả danh sách và lấy n câu đầu.
+function drawCounts(draw,n,avail){
+  var keys=Object.keys(draw), T=0, cnt={};
+  keys.forEach(function(k){T+=+draw[k];});
+  if(!n||n===T) keys.forEach(function(k){cnt[k]=+draw[k];});
+  else {
+    var fr=[], used=0;
+    keys.forEach(function(k,i){ var x=(+draw[k])*n/T, b=Math.floor(x); cnt[k]=b; used+=b; fr.push({k:k,f:x-b,i:i}); });
+    fr.sort(function(a,b){return b.f-a.f||a.i-b.i;});
+    for(var j=0;used<n&&j<fr.length;j++,used++) cnt[fr[j].k]++;
+  }
+  var extra=0;
+  keys.forEach(function(k){ if(cnt[k]>avail[k]){ extra+=cnt[k]-avail[k]; cnt[k]=avail[k]; } });
+  keys.forEach(function(k){ var room=avail[k]-cnt[k], add=Math.min(room,extra); cnt[k]+=add; extra-=add; });
+  return cnt;
+}
 function drawQuestions(list,c,n,draw){
   if(!draw) return shuffle(list,rngFor(c+'|pick')).slice(0,n);
-  var out=[];
-  Object.keys(draw).forEach(function(t){
-    out=out.concat(shuffle(list.filter(function(q){return q.topic===t;}),rngFor(c+'|pick|'+t)).slice(0,+draw[t]));
-  });
+  var by={}, avail={}, out=[];
+  Object.keys(draw).forEach(function(t){ by[t]=list.filter(function(q){return q.topic===t;}); avail[t]=by[t].length; });
+  var cnt=drawCounts(draw,n,avail);
+  Object.keys(draw).forEach(function(t){ out=out.concat(shuffle(by[t],rngFor(c+'|pick|'+t)).slice(0,cnt[t])); });
   return out;
 }
 
@@ -549,13 +565,13 @@ function renderSetup(){
   updateStat();
 }
 function updateStat(){
-  var n=pool().length, want=+$('numQ').value;
+  var n=BANK_DRAW?ALL.length:pool().length, want=+$('numQ').value;
   $('poolStat').textContent='Có '+n+' câu phù hợp → chiếu '+Math.min(n,want)+' câu';
   $('startBtn').disabled=n===0;
 }
 function buildQuiz(){
   var c=code();
-  var picked=BANK_DRAW ? drawQuestions(ALL,c,0,BANK_DRAW) : drawQuestions(pool(),c,+$('numQ').value,null);
+  var picked=BANK_DRAW ? drawQuestions(ALL,c,+$('numQ').value,BANK_DRAW) : drawQuestions(pool(),c,+$('numQ').value,null);
   return picked.map(function(q){return instantiate(q,c);});
 }
 
